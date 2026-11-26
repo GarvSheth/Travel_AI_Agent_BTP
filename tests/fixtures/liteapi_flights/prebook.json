@@ -1,0 +1,3175 @@
+{
+ "data": [
+  {
+   "prebookId": "01a1ccc6-4677-74ca-a135-e01adb6179ec",
+   "booking": {
+    "timestamp": "2026-11-11T22:41:48Z",
+    "journey": {
+     "journeyKey": "0aa9960a2a4db6ce",
+     "segments": [
+      {
+       "arrivalTime": "2026-12-14T08:09:00",
+       "carrier": {
+        "marketingCode": "ND",
+        "marketingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+        "marketingName": "Nuit\u00e9e Air",
+        "operatingCode": "ND",
+        "operatingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+        "operatingName": "Nuit\u00e9e Air"
+       },
+       "departureTime": "2026-12-14T07:15:00",
+       "originCode": "PNQ",
+       "destinationCode": "BOM",
+       "direction": "OUTBOUND",
+       "duration": {
+        "iso8601": "PT0H54M",
+        "minutes": 54
+       },
+       "flight": {
+        "marketingNumber": "2445",
+        "operatingNumber": "2445"
+       },
+       "segmentKey": "39573338",
+       "originName": "Pune International Airport",
+       "destinationName": "Chhatrapati Shivaji Maharaj International Airport",
+       "stopCount": 0
+      },
+      {
+       "arrivalTime": "2026-12-16T17:59:00",
+       "carrier": {
+        "marketingCode": "ND",
+        "marketingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+        "marketingName": "Nuit\u00e9e Air",
+        "operatingCode": "ND",
+        "operatingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+        "operatingName": "Nuit\u00e9e Air"
+       },
+       "departureTime": "2026-12-16T17:05:00",
+       "originCode": "BOM",
+       "destinationCode": "PNQ",
+       "direction": "INBOUND",
+       "duration": {
+        "iso8601": "PT0H54M",
+        "minutes": 54
+       },
+       "flight": {
+        "marketingNumber": "2294",
+        "operatingNumber": "2294"
+       },
+       "segmentKey": "3f039711",
+       "originName": "Chhatrapati Shivaji Maharaj International Airport",
+       "destinationName": "Pune International Airport",
+       "stopCount": 0
+      }
+     ],
+     "pricing": {
+      "display": {
+       "total": 11157.82,
+       "currency": "INR",
+       "base": 8368.9,
+       "fees": 0,
+       "taxes": 2788.92,
+       "perPassenger": {
+        "adult": {
+         "base": 8368.9,
+         "currency": "INR",
+         "fees": 0,
+         "taxes": 2788.92,
+         "total": 11157.82
+        },
+        "child": {
+         "base": 6276.14,
+         "currency": "INR",
+         "fees": 0,
+         "taxes": 2092.76,
+         "total": 8368.9
+        },
+        "infant": {
+         "base": 837.1,
+         "currency": "INR",
+         "fees": 0,
+         "taxes": 278.68,
+         "total": 1115.78
+        }
+       }
+      },
+      "converted": true
+     },
+     "baggage": {
+      "hasCarryOnBag": false,
+      "hasCheckedBag": false,
+      "included": [
+       {
+        "bagType": "personal",
+        "description": "Personal item (backpack/handbag)",
+        "passengerType": "ALL",
+        "pieces": 1,
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "size": "40x30x20cm",
+        "weightKg": 5
+       }
+      ],
+      "paid": [
+       {
+        "bagType": "cabin",
+        "description": "Carry-on bag",
+        "passengerType": "ALL",
+        "pieces": 1,
+        "pricing": {
+         "display": {
+          "amount": 3203.2,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "weightKg": 8
+       },
+       {
+        "bagType": "checked",
+        "description": "Checked bag 23kg",
+        "passengerType": "ALL",
+        "pieces": 1,
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "weightKg": 23
+       }
+      ]
+     },
+     "terms": {
+      "changeable": false,
+      "refundable": false,
+      "summary": [
+       {
+        "level": "warning",
+        "message": "Non-refundable ticket"
+       },
+       {
+        "level": "danger",
+        "message": "Non-changeable ticket"
+       }
+      ]
+     },
+     "cabinClass": "ECONOMY",
+     "fare": {
+      "family": "Economy Light",
+      "mixedCabin": false,
+      "mixedFareFamily": false,
+      "seatsRemaining": 9
+     },
+     "segmentFares": [
+      {
+       "bookingCode": "L",
+       "cabin": "Economy",
+       "fareBasisCode": "LOWPNQ",
+       "fareFamily": "Economy Light",
+       "seatsRemaining": 9,
+       "segmentKey": "39573338"
+      },
+      {
+       "bookingCode": "L",
+       "cabin": "Economy",
+       "fareBasisCode": "LOWPNQ",
+       "fareFamily": "Economy Light",
+       "seatsRemaining": 9,
+       "segmentKey": "3f039711"
+      }
+     ]
+    },
+    "passengers": [
+     {
+      "title": "MR",
+      "firstName": "Arjun",
+      "lastName": "Mehta",
+      "birthday": "1990-01-01",
+      "gender": "M",
+      "nationality": "IN"
+     }
+    ],
+    "order": {
+     "reference": {
+      "orderId": "5QS3K7",
+      "airlineBookings": [
+       {
+        "airlineCode": "ND",
+        "airlineName": "Nuit\u00e9e Air",
+        "airlinePnr": "RNKFZM"
+       }
+      ]
+     }
+    },
+    "contact": {
+     "firstName": "Arjun",
+     "email": "test@example.com"
+    },
+    "airlineLocators": [
+     {
+      "airlineCode": "ND",
+      "airlinePnr": "RNKFZM"
+     }
+    ],
+    "pricing": {
+     "subtotal": 11157.82,
+     "totalAmount": 11157.82,
+     "currency": "INR"
+    }
+   },
+   "price": 11157.82,
+   "currency": "INR",
+   "transactionId": "",
+   "secretKey": "",
+   "servicesAttachable": {
+    "expiresAt": "2026-11-11T22:56:48.827Z",
+    "groups": [
+     {
+      "category": "seat",
+      "label": "Seat Selection",
+      "services": [
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsy98fFZiZUuh5oFr33VnDHQdOO4NXZroFEYwNPvlEE_0QIqX75SjrEpXgi1m3XQktBjFwvI24707dzw_TITMppGY9KC7kX9-p7QQ99usITeKcJ6aGjdbu2w0ymHHU05kTjAaMUqKbxOCOvKKODQ0=",
+        "name": "Seat 14A \u2014 Exit Row (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "14A",
+          "seatRow": 14,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs8l-IURsO9IOWlfzuXqXabESfCBfS84E8tayAdpOAUOJdrFNBclBfi57lRfeBr3wRrb3mDKvi10kgK3Zhfcp3y87pqfKtd-ASnHigMSXABq1GzVTLprdT1wBQwHvm5oZqeN37dE8Mu6zdERV5lUE=",
+        "name": "Seat 14B \u2014 Exit Row (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "14B",
+          "seatRow": 14,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsb0DLzMQtol0WR7_yWlHCpKkZOvhIjOUL3tb4r53Ckgv8QhLSVh3aSOLvPHodXeKLYjjOD7RxJ2JUuU4x1TDrAqjhvf9T_iDb6wXJYp_crkg4-QrLdIAZlUp8hSY2OSSDH_U=",
+        "name": "Seat 14C \u2014 Exit Row (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "14C",
+          "seatRow": 14,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsclgZC99YBqsIfyV5iaeMtOSOxM2mXZl2-VBk-VSJVq2-uprO3nasoi5h3j_6VzeX83WjMusxZTpyElMg5p-kDtw_0UN6izgqLPCIXJFb7luzBKPqX0sbw3gSZEfwYI01lMI=",
+        "name": "Seat 14D \u2014 Exit Row (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "14D",
+          "seatRow": 14,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs4bLu8LuP3aABnswIxPD5xqVDFTEUtSZkptFFxGd90PJJuWKpfQuyNfO-bv32yc3e7V24svGWukVoCs00ES69byQWNzuXVRIyR3ZkEB22Bw2GEP34AYfVAdyBO5MBRNGMfBFMKA5obXKeCwUwohk=",
+        "name": "Seat 14E \u2014 Exit Row (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "14E",
+          "seatRow": 14,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCseHzmLyKpHVze33psM40l4qG5Z3yZ04Hq03WXGDS9WRQs0ulWvcpb6eA20_tKxNKKK_DMdjFpd_MZaHUpR6SOEYocl6VkkNnun5HLi7Z78wEvrpGcoTcwITXxbhkkzOdv6UaOc2P7axsPbFcTB00=",
+        "name": "Seat 14F \u2014 Exit Row (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "14F",
+          "seatRow": 14,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsfhs5bpq1teevcFCD0qUWuoZFPM8jrt1Y6OQbw-0Tw5wKwu3Zqcm61xxDZowQ1qdjzh_WecCKTfEpwM5BQ9ChRNYpEzmtR-9RLThYkBTBiwWNdhSJWoJEPlQ743liDvz_tzE=",
+        "name": "Seat 15A \u2014 Exit Row (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "15A",
+          "seatRow": 15,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsGxIWajXqho1zdgoylzFM4fT6naQQgUsqZEH1tZ6iI4DtS_vC6NOcujNdXyXP8yFkxw3x7NdQws6pk6EA5F-bJB3ScebV8tXa3QHs_fkLfVaLXDhoOQRe9pSyBBFcaCQ0ylA=",
+        "name": "Seat 15B \u2014 Exit Row (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "15B",
+          "seatRow": 15,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsKVqrGz_WIjpikiZliE9Q-fmKU0LkJVwZCnMguPl0uDnm6Xv5deSXPW2nLerFRe5VUEJYJBZJCovApPuYzHF0irJ4xagYp2_lk-BcK_yvcrnYNvqWQiTwE6Kzx132TXhblMtESUbVbTpXQETwmPo=",
+        "name": "Seat 15C \u2014 Exit Row (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "15C",
+          "seatRow": 15,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsAkt6o3BefCDYbE6UAMKzcr74mKRp3mwhBEuH5mL_OiGJgOfbdJWQqZ3wAcOvZpZqMUB-5jypaHSfd2wknTkU_zJ6tiyFJwHilIC6s2l18ZzBu2xmjaxRyOrp2imhQZfbi-iR2dw1d-Nk3mBj75k=",
+        "name": "Seat 15D \u2014 Exit Row (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "15D",
+          "seatRow": 15,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsLn78vUmRy7B5uB-VVC0g1kulwzLQva3oMR7b-GuXCALmfklIeM82kqTUnmvDSfWi9xfA4OkVQaGtkt1omHkAv7Y39FWHn3JPHp4gz5avS4fklfZ178QL5yymszcgDTW8yIZii3hu0ZQYPiSqB6o=",
+        "name": "Seat 15E \u2014 Exit Row (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "15E",
+          "seatRow": 15,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsEg_WxOfhJnfpKwmFGXvr3xwCRZ7dVwyI_wrwrnvpbGxBsaNRp2-13btX4jo5EQ6WBoD8C56SC21s1HEM7IN8J7Jsv8b2XN9fhEuc8whXB6Oqkhxu6AYxnnM5zJRw8sjx3GXA2gNlt25c_qRR6eg=",
+        "name": "Seat 15F \u2014 Exit Row (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "15F",
+          "seatRow": 15,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsr8dgpuqSBlYyoiw8h3iuqwn45uuzvkchBC6NVdAwDODaqG-KLHLojIrjR75AEL_1X3Ewbwbdn1CdnOVcPTaBojjWcXWa7Ymu1MWncWJkecOh6GOx6IqdqpTjBipG2ekpZg0=",
+        "name": "Seat 3A \u2014 Front Cabin (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "3A",
+          "seatRow": 3,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsIk4gBhDiLonU90RQzMb6r6rZKP_N8w5VsAvs_UL2ww_Tbf28k0v1fFqiqqZ526GZU7ORF7HeqlatFjXbPSoY2B78IGVqHFXQp7razcMHhuKp2NhWfeSfll0tP7NGyU1C6Y-Jrrls35pxRYpBfBU=",
+        "name": "Seat 3C \u2014 Front Cabin (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "3C",
+          "seatRow": 3,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsKtjkFXAhYI3bV6c2W8GapHt-HblUdx1cOuFCIKgmvrHp-5Ahq5__rTsq4-zBdhvhJcBOweoCKblqcJz3AJllFec_q3jXGRUDbzjJZd3mZZ1wpJwze7yR--OVWG8mlbkKZ74=",
+        "name": "Seat 3D \u2014 Front Cabin (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "3D",
+          "seatRow": 3,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsCjYDJ7rcsVq-r3iuBBr4ML36Y1Cx7SQRsYhsbydpF4r-iSofxtGT-V5tGwR26986U9edqYk3DZnH-OFxrfMlF8AGQzz3CgXP21QV-fCj7l3ZTPxEYNtTd112TNJKnjLvGL8cqvTfMghIatBq7tw=",
+        "name": "Seat 3F \u2014 Front Cabin (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "3F",
+          "seatRow": 3,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsnih8Fz2ZUPgNvuFhBHO9iuyRhNcIabvZMykqLvCVkalkBei8FjIZd_q7GrGCaKBnwhks7TSont6J0YYSYQsrCTZcEWq3m4655pvUMONdO_wvk9NJZBpOHQCCOlvIGvRP55xh05KL1dhqfucPpcc=",
+        "name": "Seat 4A \u2014 Front Cabin (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "4A",
+          "seatRow": 4,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsrLj-Z5la9gzH4cv3-_ewmSHLc5x_OXfS2YblTwAdnle0mt5cfybKWBLaDTAzARZ5BJ5isOodyfGOt5IpY2burMGlxaZ7xr5uYHLqeGVMy8iEjwQxU2WMRk-pXn5i5DpRQqyXRbeDmDESCCZwyio=",
+        "name": "Seat 4C \u2014 Front Cabin (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "4C",
+          "seatRow": 4,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsNRG4XwtrtzRBEZdMmC8wup79YRTKyxoINip5mUIl4oyWSKEBC-uA5B4dEEdeYRZP21I__VKYPMSIuDBxyn6wiJcABfqonrX25vJ0rID0K-l7KJpl02i4pOgJfDV6ZmuC6nQ5mpscF90BA0ET-PE=",
+        "name": "Seat 4D \u2014 Front Cabin (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "4D",
+          "seatRow": 4,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsyzxaQ_eFTuHdIV4jawbB5l0lD3qpxeSFGhG3BaGfFwVM2hBDyztdq6-UHclBhbY8nZyHtS0ayLBBzpxgCI2yPfxnLnidsQ-Md0ysMNRoxVc7CDZg6xQgriy_x8zga5tNhGEqupmAtpaSJcBzKPY=",
+        "name": "Seat 4F \u2014 Front Cabin (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "4F",
+          "seatRow": 4,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsnpszbeTxv-IY2ZTRHriNqsP9AKiC8VrIxxizRteWDPMVQcWfDnRwyxmy71aftZJj_ShZbpnQ4-khR_GM4st5Rb0yvhamKigWMmmOFckYKhgtwhS6bzaR9Stp1twWVctS5WaLx5YDMxvSPzgCxBQ=",
+        "name": "Seat 5A \u2014 Front Cabin (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "5A",
+          "seatRow": 5,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs1WG7wuI8z-f8IifujP5qKba7NpKSQAOBGylSMwoECQRaNN4N9QwmR2gT2_77zyqi9bSDD3v8_uV__k4zA0v3Awii9oPOHFsLItH2FURn5N-lYGf6S_0L738Of18Vs7C-zjC8ExEpH6YWBKhGbv4=",
+        "name": "Seat 5C \u2014 Front Cabin (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "5C",
+          "seatRow": 5,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCswFdcxXOEDDcA0N7cDnlKutnS41ZYRP1aOGretpCXp8YIwS-WEktDjBSzHyxieILYOcVNkpS_-3H0pSGoFBrWDC2lFuTVtLKPwVgs5QNS_jOPWAQDglmc8Zah1IGm1npekX69PnMdHTeMTMp7mOU=",
+        "name": "Seat 5D \u2014 Front Cabin (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "5D",
+          "seatRow": 5,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsuteDryakmIOCDtLTpURLHlZwOMDujj79EcCjQs2tnW_WxthG4_Nf2HDg7QL8sQVgmdWKT0VHryCr5TnVHkgTNVdd_OP6SKl-c7XA6k2wucgyqSMWBaGN4Uc62zV_ft96MQovgHxg-hqw5XBJhRE=",
+        "name": "Seat 5F \u2014 Front Cabin (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "5F",
+          "seatRow": 5,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsw_1qMbGrx32HZ51Dd9TY-obG9i7edY7dtQ7BmQYVKlRRImhp6yb4j4NLsH_fuQLvScx9qhNOC4s-rp5DpssTDys_kb4_AZyGQIvwB3z24sUc2r_blfj3yvaznFy2xf53Uf6jM2CHB6Ud-5ruE8A=",
+        "name": "Seat 20A \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "20A",
+          "seatRow": 20,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCskO_0wLsajQAZpUEGwQ548wuFRnS74nuiRfFIeqWhk-FcgmtiK_eftJMlqoIfB516K1yXJ25YuKLpWnfKFOBTecgDVW4Z2rH1COn-QIEuVE4qUbg2bcmLoHXTgUYJUkujDHQ=",
+        "name": "Seat 20B \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "20B",
+          "seatRow": 20,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsYfcUEjy0JVTx_gKQjKWSQfddvNnOohtLHgFLphANhuS6DNBcIEf5jLPvd5NIE9LXRSb5DXcsPTIxDi4Co3o3YVJfSL07t2zJXu0Dr-HQDJZXdDb8-1_s8Ak4az_1RA4XPlw=",
+        "name": "Seat 20C \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "20C",
+          "seatRow": 20,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsltNeINxnpUadWp2Ao1PLCPWS7V7K5sKWhxpt4Rxfp6zjr_nwwMZb4uXkHlOOtTX0WQP_AWYZvT5oekMSk36pHsQgqMoG9ud-idpmtjYj7QBKPvhYPuZZHtyjWBPbDaK5_QcQs-GDljgSkCZyhB8=",
+        "name": "Seat 20D \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "20D",
+          "seatRow": 20,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs3w__HW14GAnMhb7LE-CCfS19fQ6Tjv5xgZNxepzpsLDMFaM3zVFecz1g_5RT-xfD6Ir_AY7TmKM1T2zQXdVLQX7P6SCDO2ie7A8-9eCoKqG-y12m72cNmy20dSyxdxEEQ_o=",
+        "name": "Seat 20E \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "20E",
+          "seatRow": 20,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCscuyjMvbFUbzaDBmZDC9bTt6LNO4NOq2_Fwa_b3GyesdBRlCpXIER0o4a0Fv5ehkz7KAO0fJBnnTeHwL3QLVN6-8R06r9ks8LK8l3Wd4XcJLsBiLk2XElnDMopElh77s8HRCi0jqofGCLt2lVrtQ=",
+        "name": "Seat 20F \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "20F",
+          "seatRow": 20,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsCd05R1U4GdsUM1eVVgQTIyKgYVc5-0LF52S4C6l42lD0iQ5ttoD18OAmRStYubK0_Jh1wcZrQZWBKf1iOuENWqP-oBmS68HA3QZyrKIFb3hMgNzg5qn4aqiMwLwyankmf_Q=",
+        "name": "Seat 21A \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "21A",
+          "seatRow": 21,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsFooHAgtkJm2VGRsGkWucwKvdTUgAr_PAVUgdNSifvNEadVv2ixq6x309g2SXN63wp849V4VGGqhqNE2H0x_tdtVNkduKxWTcvJoCsQj6Tvrhh-4Z691DQG7LdyBMrgvGHtFG55bbkXUF6BK2D4Q=",
+        "name": "Seat 21B \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "21B",
+          "seatRow": 21,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsajGgsVlsj_UYDTNX0sf1KSWaJsKKNtWxGqj6XiQzP_CB6yMTxPmML-75N-jW_ipw3n9AQ-QZ-WeQIfnIcvy-pePWMQ3QIp1eNFRr9_gJPB8F-DXELOuPrV9IOQpg8cfr4tBhgA0IS2_h3sp9FIk=",
+        "name": "Seat 21C \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "21C",
+          "seatRow": 21,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs8dV41lZoJS79sdV1JnsVW4wZZqR5CBhbwRC28sRceNkYvrlu0-5lW6gxm4Ldd2nV1FWhKvAy9bZPKhk3J7MiD6MsLO9LrvX6Y4hJW_bWniY-TmR4At4kagM-Pl3WvPFfVUs=",
+        "name": "Seat 21D \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "21D",
+          "seatRow": 21,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsTxla_DKwtQcNboRID4P9weM9JKIow-S5Bwhw9N9OIXyDhQdkL5ri9UdiAVBNKC0wI2msCLDCSUMFvCxn0xGFZtZb7Yhx0x7eZ4wdrfgIpaELfCvdit5WINY1QwJcf1wLU4OtkStnHUVANdTJ21U=",
+        "name": "Seat 21E \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "21E",
+          "seatRow": 21,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsM_f0QBVb_g6oDJFBOvTVyQmzXKUApkE6RZU4IDSfeMa5j9X0ij4LMt7Xabt-BpoU0LES1wplQ1saMncRPHzutHp7yZil_b31AoeqT1TIVA9F8O4NY0-D38dTAnDRxOk41II=",
+        "name": "Seat 21F \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "21F",
+          "seatRow": 21,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsW0o4P3F9QLiLAeEqBZzsL7pWlYvOHsIpbO2tzf1QRxdGwZ6s732wpKqAsSuYm09IJi76xLUAFltGnZkRjz8ELs-z1hAUugtzrx2LYye6GuELXY5dBwUn80R_E8jj4qBumE1h9t47UcIf30fEO9U=",
+        "name": "Seat 22A \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "22A",
+          "seatRow": 22,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsT7JVf_UBzOvBH_kUVUuJ73-42ypJsY82Bf0xnnHRCnKNEeAkmxfzsCOUG6_FHo0ferGwllcVJt_nT_tzJX-2D2SfhxV0JV14ZaqNqeg6J-mR5fmgh17YF7uA87wbbJ7BEsIOtnhhwYOAAypZSi4=",
+        "name": "Seat 22B \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "22B",
+          "seatRow": 22,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsKdYNLP0bJRiUNNbIipy7MhedOAk2aH6RFYRhPA1oqodDRjzPcMCL62cNFqpnAdFoWtPBSCurPvivXHOJ0liBT9aZOEtkQ87N_JmBSS5aigJwQHIjYMe-rV07g-mnbA3WKnE8ED07Fy1DVWchmvU=",
+        "name": "Seat 22C \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "22C",
+          "seatRow": 22,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsJHF3cgkkidkSaMhV6f_f5wqECqr4SeBI5DYAAEqUKuzxGpNJXNqwmaITHq92ava71qDJe1X4yZ0dW8gtVp6mbO4DFSGX6PNbzuo25AP2JiZA9kaukjKSvSPlUwBjfjMjPnMjucwWzpa8f_a45Rg=",
+        "name": "Seat 22D \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "22D",
+          "seatRow": 22,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsKBXtuXFgdKF9pQjPZ8nClhUh37kHvKUm2tqtA7u2E2aUjB2LE8S4-B6VMNMttinY3Ths_0Lp2ODv6Qb_eEOk6SrDdwBJxPubs_H5oM3qwZQOwOo9_qYgrPxtEbKo0h9SW4TKrvw6k9QbulBQJHc=",
+        "name": "Seat 22E \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "22E",
+          "seatRow": 22,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCslsD0cZ53Q8frTTBW4trxY1wfVyOecvbo5pibhME1tJW1Gh9meDEpzdVYv2Lqg5zW4UUbb8wYPJMygYJkq74saRKbpw0d5eUMTATQuOqFEvS7MtEwSEqFykOloFoPdZKvbRK3MwTweXR9RTcQJvE=",
+        "name": "Seat 22F \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "22F",
+          "seatRow": 22,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs_AC5bjheBcTgpRUOLA2GEkAjIfI1MlonSM6i96y78sy0AFk3eUxTObtDUrnzyBIXumA6bxQpQWXV7acR1-VmfMauXFuJzOzyzqrR9gnRqQ3r1KO9d4hXzaoHnQ_aJ0aw1tvhTWGVrKswF_l5wfY=",
+        "name": "Seat 25A \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "25A",
+          "seatRow": 25,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsKXoXN7VoaDNGcRyj8SEHzLSuBoZNrpBqe4B8kO_mefS0u0Mq7sSpByBxfwH9ErX7O0Ma-Qp8CUz11-wgfyJfP7VdzctOkmQdXIfrXOesSJLh6ltzNuoLk1xTkgVTOFo8NuO50NNTb_JpS6NW9RQ=",
+        "name": "Seat 25B \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "25B",
+          "seatRow": 25,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsQHaFXpBoGAiPRIzeNOlesFn9SOxWrReLpT0EbnpgZfhz2-MzTQ7t6STKhpM33LXX2GebgYt8NVcNcAe97AW8vdBc-X0Ulf9eyXQS_TYxy733PvC9odc5c6h7NLzKlnrF2tM=",
+        "name": "Seat 25C \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "25C",
+          "seatRow": 25,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsGD2GFM_Lr6zZYWDUfF9V8KptV2f-JzkD5v-ZPDzESItJqW-NlzA1Iq8OXwhotCH8gqpK4dHssVp-YVHra-qSKnPEeHHwHFZf6JrmVpq-8RNU2rBiR1Ybf1XDWDiJM_F03GQ=",
+        "name": "Seat 25D \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "25D",
+          "seatRow": 25,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsxtBvfdd9HHszCZp4QFx5kn2NS9awjlpOwTOLTg36NIwU1MxZiDmct_AM7fujpC6V7FdxtuUoiYLohfvXdmM0PlXqyaEKCDldrbZAlvf_MyeZWiaVsOKFLasi1FAL0dQVJB6kFP0sSZBkdtg1o7M=",
+        "name": "Seat 25E \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "25E",
+          "seatRow": 25,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsoNs-I1E5aG_y3fZRwTrgzqBjn0Jk3wpj6djWdD2L7LILYkkprLh2RxEd9J57wcL_5WY3WxrQa5wdrjWorA8tDxDbPAfgVllp6Lz4Zw2hQQAsq--nO9YhpTpWmLrC0UrQ8f1yw7TUPpybIMc7FFs=",
+        "name": "Seat 25F \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "25F",
+          "seatRow": 25,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs6lydpH_CXNjAThtVofBKq_rnCFQAoISXRXWq0Zl3hhdNZB6zu5aHauPNSxv6onqGptPtDGgJqgHUcH19vogMC4LDYbt_qj1ivjyIFhQ4fvA8ex76_pAA4uOHz8V4GA-Pz4KdKRSjy-BCPLNfS2k=",
+        "name": "Seat 26A \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "26A",
+          "seatRow": 26,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsN8_pho0ARSXbIFNId5PlEM-7bEA-uRc6H_uhVHuOgSXF7c_0-JUnoId_ZYTiC92RP7zbYYfv1ZM5dKdIQSPplJjbh8d3O912ZsRCv9Vk2ttQzfEJr03a5pHsaM16pbB88VV-5Ha-bmFt2sTWCpg=",
+        "name": "Seat 26B \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "26B",
+          "seatRow": 26,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsJdpwugmiRLzs5KPUtL2Jm0osaStC1VF10sGV_iN78IVxDruT8_jvx3ZUPIFCrbNCAgsWANhhRcmyslK9-VCpWT-9bEJb_SMs3CnxA4qwBS6i0ZmC0iMJbDwUHFt2mxkOoHfwREO9o3RoJ0TAlX4=",
+        "name": "Seat 26C \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "26C",
+          "seatRow": 26,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsNqX22xMRkrXJaImCWLJbszQlFLiOQswls2zh_0snvodiFL8zdqaUDB46ndky8hKujna6pe-qq5K7KMlPEukJ_bbEheUPSFJIix6xLdkU6TcsOYeCjb8m5Up2kzQursHOBGBhNQh_Ntn_DDh8qHw=",
+        "name": "Seat 26D \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "26D",
+          "seatRow": 26,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsTi2fGQN8-b9Jl0YozxyXhXeZrnGEmkimjX32driSbgnk_MtMfVGJl49VQPUmiI24nMVKSS6do42O4VgqpCYJxcBgmxUZBfCf6DHek2Vsti9rMhl9tBM9xG6Xf6ldt8M82v8XywT13DRrLnYVZkA=",
+        "name": "Seat 26E \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "26E",
+          "seatRow": 26,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCskjk2oARgHZ2oF34wsoCx0rjuMD335IlmrG5__JF0_fJPzZBLmI7GJQaM4T7GozaPStYdAx70HIR9lc3S-KDVPGwU6NqzwGnW73F7x_Eo6Uu7af1PcpeEsGEmQbK7rY-RozTNDGxcImsrKH_G0aA=",
+        "name": "Seat 26F \u2014 Standard (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "26F",
+          "seatRow": 26,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsibD3Xf2JeJnBy_LakLsF5x1xNwpgCdeaDPUvg1zC47DGkXuwbWlTeDCk5AqrTwj8MUbmT9Hh-SR9YBlkP30cRvezwOxsJXo0eS_tZpbeAVM3szDezOX1iMtUxYJyp20ui_E=",
+        "name": "Seat 30A \u2014 Window (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "30A",
+          "seatRow": 30,
+          "seatType": "window"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsVNeKM9Fsd3QXljDGGcrctSHGFQO816t-lHBRykmesaQVdsb2d09UxXzubsnVySY7TvSUQvi5ItGTJf7fpzCE_LJxwAIc5PPZLPlnCG7zRLVxALX9hG_QKA527RMtunOknf7ioIZMTOIRSlJeUQQ=",
+        "name": "Seat 30F \u2014 Window (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 854.19,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "30F",
+          "seatRow": 30,
+          "seatType": "window"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs5PnxsYWTyJj0IHruA1CJRBNK7kczeYKmfP-Lu-P30tleBB-42QX0kNkLQ2ZXfW9H8l6mdreojkDFXsehqcWtFEmAGx2NlNyKdyuNu_M7EpVFNwYghpr_yUXPIGVjR9Y6nBnWfsKmVlQptlekbCY=",
+        "name": "Seat 31A \u2014 Window (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 854.19,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "31A",
+          "seatRow": 31,
+          "seatType": "window"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCshDdMvIx8J5s6XN3afkkHGsLgLt4bnnyfESh_9w9RNUpVeR6YqUQYpq8aYCSiU7jx8184-jqtgyt6U-rAd-4_fKQp-vts3ckq3LGOFA9glu1h6swPomndtfxrduBKi4cXnbhojcs28mJxI5CyBgs=",
+        "name": "Seat 31F \u2014 Window (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 854.19,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "31F",
+          "seatRow": 31,
+          "seatType": "window"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs1GXhHdV83QSVrFqEReHJQ0cTLyp2v8aDVwsHpapq65lZXsa9t48ODWV1SWuudpdgdlP38MM8-WJx37gfn3pSNo4AE4tyGU0DZiQQsEsiTUHIRoIKY8lxDtWu_-x1uyXfIbYwXECAQKxJgZ873BU=",
+        "name": "Seat 14A \u2014 Exit Row (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "14A",
+          "seatRow": 14,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsvsAw-xq68WoZTb8CxJ5fC7ZaEeCC5YOGqTclcdLXot5QBSwFfiO50KNa4WQ63ETUdTpryLLZzVHAzNo66UM5CcIGUr0mRkNhZD6QQ8mZUKeZrFDZf086bBBnHAQipC5tq1ObjXjsVW9Tyhx220A=",
+        "name": "Seat 14B \u2014 Exit Row (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "14B",
+          "seatRow": 14,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsg1wb7ZJFUG-hbtuJjYuqWX7xm-ojZAMCwXLMOimJtl2NMqgB2NRrVZ5BEouQSxIJk5E4wahgXmOfm56HvzzrWoPHZcHy2yN8ajOQO5N6cXQleEgL0ky_xyBggCmVU-2w3Hg=",
+        "name": "Seat 14C \u2014 Exit Row (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "14C",
+          "seatRow": 14,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCspk1MOitS5Yq3MHzYF66_B3Pv9Bihj9tlays1Dab2cCOnYm76JSQlk0-2spzg8uxayst3q3efMdZXPtXtuA_BelCPNkWdcR_VoP5FqIRVOQbEB8F62cI2uAbKSyFn7b2f97M=",
+        "name": "Seat 14D \u2014 Exit Row (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "14D",
+          "seatRow": 14,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsSrRrmrDTiEh0pIbnI-oagE5et_vujWo8o6rfAb1PtI5x86U25h3EHAFy45B-vcFRmOahI-YrNshkBXbgo5BsTM3fAmsQkhsRsctKdt8naOiyOjODOVsAWHVqAb-e79w3P-TTMGYhcEQAA58UnwU=",
+        "name": "Seat 14E \u2014 Exit Row (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "14E",
+          "seatRow": 14,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs7ltnwMz7_Chgyfd6ljszR1GYxA7G29Sj4Q1y8mgxRbb2mmkdXRaIy3FBHjiz7djuUgVUIQ2cHqtKJkMK3YzaN5nnWvKWznnzenlliQP66T5ggdejswh0wd2VGTQjq40C9d882ldOMVDGMbeAnZQ=",
+        "name": "Seat 14F \u2014 Exit Row (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "14F",
+          "seatRow": 14,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsvzDyAYM8vD-3uUwkKSJB02EINjyat1AQXNPl_cbObp9fqiBz-nH0abMq8CLIU4BcphgDs_Fgc8xIShOLwYy01tV05dlxqfTwvcgEKnL9RMY1H7s1NnF1wQlvh0ufYUiIXQc=",
+        "name": "Seat 15A \u2014 Exit Row (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "15A",
+          "seatRow": 15,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs4Q8aE2BmkI1kwdA4FlHokeGwBCAfAws16ely_2Tt07xIXsS3U9ynUD07bb7gTlkwsVrgkM_Ux7NCgLZBkSFFd6ClvrkkurYNCCp8v0Q9eRq-tYYcxN4jsXFL3spcXtgWxoI=",
+        "name": "Seat 15B \u2014 Exit Row (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "15B",
+          "seatRow": 15,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsSQmkLhokmhfE4mE-Kj0np9X4Hfvp90HLyjQSFNHeXXhigrwdq_8Kun1u8R77YDdLG3RdS36vD0tkekP15jE6gWq_cbDgp2kSLyJoJKn5M1EGMDp0PW_RMmQ-4uvtFTZ-AfkihwUSc-bImSX8aEU=",
+        "name": "Seat 15C \u2014 Exit Row (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "15C",
+          "seatRow": 15,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsgoyIMQOEk2hZp5wA8-o-jC-K1iqCeKLqXVU_Mz97ZbI85h-S5vJMy_hdyiEvJMy_IAszoQ0-T1GDLAZxfIxd7qbvdkcD3Hy3qSfrW-0QaJO7O9PqjK6l7MkSTBiHyve5MXU2S9D56CS1cglklgQ=",
+        "name": "Seat 15D \u2014 Exit Row (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "15D",
+          "seatRow": 15,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsh0J3xjGxtzNPLvkBwxOx_ZT-_oaqM1E_7-jtmiD6zJJHPRXWkBqyEjJ4hV0QlgZXVV4CKdtQmMV9zhZTMbZd_1VMUz0GY4kXff0DMabJgXQkCALnUjd316rZwtmhY2T2tQGvPKpZyRPiVJx2WmM=",
+        "name": "Seat 15E \u2014 Exit Row (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "15E",
+          "seatRow": 15,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsVF6pV-brzSPM_pPTQr_QbWZF_ui0CmJ_8CE25-sPj3jVh6WC394Yx9o3pavbqqVSEwvk3YDu6BSKnSdgmyMBanYGdjRc2SaBtYJm8mOFHkPT9YZrcMN_lPL_0zhfuctcgG0eUj72Hnr5W4u9kmw=",
+        "name": "Seat 15F \u2014 Exit Row (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "15F",
+          "seatRow": 15,
+          "seatType": "extra_legroom"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs6owzrSv75MvbNLLVLqXJRBEcy8Mpbk2phRLA0Tqtal3wLMWrSWrvyS_s8a8pLoKvWsIXS-r6IasqeKVD6x8eff657zNvRrYLEjs6XVzm4GLleFLg41jFZuNdOOEx3N032Ro=",
+        "name": "Seat 3A \u2014 Front Cabin (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "3A",
+          "seatRow": 3,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsZoAbGapkzc6s0uF-tAOj2nKue91gNaWZcek9evXAF3yxCTdUEvhAI16n5oincpoefEW5TIqpgqv1iDFDWzTNgEVVvl1xnUaIhb037yfNMion9VLEHqTQ8a_JDQkCD_pEz9hgP8fPtj4h8dg_fkE=",
+        "name": "Seat 3C \u2014 Front Cabin (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "3C",
+          "seatRow": 3,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsXVqttqfcNxQBiajZWicH_D1ttVU0uAWmU1XXiRZI0qi2UVTW3H9jqLNeqZal-yLkVym6yys-uh1RiS4xn14vPR-TZ5UBIE8W_yC4LVA3IFMUIc72HrxrYq90K4kGmlkI20g=",
+        "name": "Seat 3D \u2014 Front Cabin (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "3D",
+          "seatRow": 3,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsVs75a0TdvEkpB0CnErBDC3JUOs1b7asDa1vuJHaHVk72aeJajjkoKW8Ax25dLbz77DJan1FcmV96IOZoFTdt0tzPXzIfYla04AAL332FLJ0FTFmO1BfGufI0VJcIW94AkC_NGJlXi7PODqyTNDE=",
+        "name": "Seat 3F \u2014 Front Cabin (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "3F",
+          "seatRow": 3,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs920YHor7Gjga4dCPRcYsaQxxr-8sRSz9AVmTiEFLFTF3oV7G9W8xae9jJFFW1nBfHCFsYCPRCCWZOsSelVc5QqHTpYFbqtxwfsFcd2_1OR-XeSGFCO7bzCV0SD1TdA1bV4cEZ7S9JxC7gpQU9Ec=",
+        "name": "Seat 4A \u2014 Front Cabin (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "4A",
+          "seatRow": 4,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs5bcAgdc3TQwRAJBZxun-KTGLw_7vc64mQpVXSjWhQzTgPL0MPFHTGP_JDw7BcMno2opXAgjiCjD0tUEI7rFquXpdJIW_sbBdUPhnU5T3YnmPGfn_lbRPV5aEzAe0MocDBlJMIBCFgmOjxNOAkvA=",
+        "name": "Seat 4C \u2014 Front Cabin (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "4C",
+          "seatRow": 4,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs1RH3chCCZNWutVDJVfK_VIST6K4Y6adOoI0nfQOvXZ7kxN956I8f25sZQyQmE9lyZtnsz4T8qD1yfkOtxsUB3RdKNUtZm5GJMeLZXqStSwybhy6H0M0H_Pb1FabITIad5PIelvLRssaqJ_usMyo=",
+        "name": "Seat 4D \u2014 Front Cabin (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "4D",
+          "seatRow": 4,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsOEoM1NuOUbJ4Qj9FhQO9uwX4mRDiY-sX4MZSWUKmOpUbz-NJu373Hb2J4T7uqaaOAADnGgmH1vDK5x_X4KDXvj7T4uCpl7TQxYnXYxDeCZMjYoGN9Hs6Pcu8Fs-BcaoMfYc6V205f0X-zxRXPUc=",
+        "name": "Seat 4F \u2014 Front Cabin (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "4F",
+          "seatRow": 4,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsRTn6Xj7DjyQLLPcL0FqVsHlt0_PkRj2AZFqXq8IrcJkp7hiCsQ_0Roip6RfbrKRyJaK-EPFOEvqknanGZ0TdWnGcxB7WShzi1iZYXxQUTRRzWKzUyTfapl3vHwRU9pMQJvTpiEA_XSqoF7iaV9s=",
+        "name": "Seat 5A \u2014 Front Cabin (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "5A",
+          "seatRow": 5,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs1Iuo2f2JtU-g54AB0qsxvAAA4zbEqF_whdMdo6rjzsmIv8RZmNdUtLfpmAfRkGX0qKSz5Z9lgYsJ-AtgN5RA8QUcfD4pBUx83aR2BhTtK6FUk5PGWCnJGQ04xjxmFYjxKaMnenoIZLjzz3O7dyU=",
+        "name": "Seat 5C \u2014 Front Cabin (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "5C",
+          "seatRow": 5,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsqPAgwa39OoWtO2SMXddzvNpzOqFDIkdXF04Gsfq8KzFTc2Xkl37klCdHGFUCVfY4nmrXqMo3Yd53wTVlW2-_90u0JOiyDVKYfBrI_CTwK8AqfmH2NQb08yh47F3Khwx-Dv_6o1hVF3NcrVSZpyA=",
+        "name": "Seat 5D \u2014 Front Cabin (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "5D",
+          "seatRow": 5,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsE_31rn6MsOLEpgQFU_1U2zMx7WOaRH4Ytz5o0aej_xaysZeBboTkICSDgY4zZ9g6WMe1QfUCe7oEwOPC_XrFLBVi5qnMeJc3A3szLs9BS0b9DBcDGBeWxZKCLx2fHwQdJ2hDwUAZSTtu6-IYQKQ=",
+        "name": "Seat 5F \u2014 Front Cabin (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 2669.33,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "5F",
+          "seatRow": 5,
+          "seatType": "bulkhead"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsEfXx0TKxdI7Gok-sDm5rU3RHvAxlEPyvJPtNkWi9Mgnzl9wk6BJRp-6LgvrYpG3i9sfVc8bKQ9deqjmTjuJJkzLPZi7UN7dbhZNL9jw9SsHY3Y_nseZrB9vd7WhYsMw0nAnd8_EeLAJaNZ1Pq-g=",
+        "name": "Seat 20A \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "20A",
+          "seatRow": 20,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsHN6J_94demK2i1g7Dw4DzIqVmNqK2f49cA0jjDsxobZiYsEdEUpTwDlMQXfYSbVzYOxjFKCzl1Q5-6e2KZJdxCVh-6ElIdIkjTt64P1rGkcWeZCfiCf3ptbFidEdwpJ9FHY=",
+        "name": "Seat 20B \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "20B",
+          "seatRow": 20,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsNJ-WA49KvfRcUBVHxmqXmZIyHdBUtvBsbZ_NDoc3EIUGxSLebNRnaeAO1o1Y3zGJV9ydPHcKmqB9RDiAfNlclqqtWQpns9uIdzf5A2g27bRNUPZBe03_8YbhinZqHh9-RzI=",
+        "name": "Seat 20C \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "20C",
+          "seatRow": 20,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsDCU2VblmTJMFyp8EJTlB7TabLunof7b_Zm-BzcVolhcA7Cb5MstprN2Q6vvTEirbC7xdY6VSiryEU-9D6vg3uQDGQThphPHb0MoQIgeDbAK_AIf5BzScgz5kpf4ZVZHOBKsYzalvR6BL_XYatvE=",
+        "name": "Seat 20D \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "20D",
+          "seatRow": 20,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsCbxhcFMlhb-detbXuIk3WxuHRFdFLg5sFIDtQyGSjsDqipyUIAXLkUnyYFXlTc9H9fMSYyenp7Inb1ka2epfg9RDMgRyAp882lrFlUIfJQlR1D181iETbB2g0a_u4goqjTE=",
+        "name": "Seat 20E \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "20E",
+          "seatRow": 20,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs6ibntVrPiLpuQ-tNGg9NsSNPS1uhqu5s3J6OM5CndmHTZMXe_v32DZhUs0aRWjxN1LxK-hCNdfOcU6OfdYXDArFhPMlqsTz97HpkM6IF8FSjW1r2IO5phlfNwjjN3jfQeWbLbAsO-wlSqve37mY=",
+        "name": "Seat 20F \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "20F",
+          "seatRow": 20,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsLcBg8Kf48GImkY_1C9JpaEjMiv9ZI5td6m3rnm_j4QNmtfF23U2xpGZhZ7BpkqMhvOJRqu02bhjUyvAvke3h0SDIB89hHbVop4GD2zxKQcBTIx5RyqgWD7tbbJZixTzzVNo=",
+        "name": "Seat 21A \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "21A",
+          "seatRow": 21,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsVTVikrQEiheZxFFPRVlt_73fxI6974StxV3WLJHg1PmCC5nTo-o66cLZl41ZhuFeLbwLxKEBX-ykKJVBbFcLbx0xV4qzkH4CbFO34V7WNTzdb76rv9ROIKbv7oBS2Dw2-t81u4gDSf4CAiTgah4=",
+        "name": "Seat 21B \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "21B",
+          "seatRow": 21,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsJxexW6Pt42-cjDM64SIGa5BSl8pXLxS49wODb0tWxSAA7bmHP7TGjspsSekkwSwKjJF99OGJDGaztpi0Xhu_1g-qVXf1AsCzdjDBOokZA-2-SzQM6Sb5R3W9FlLni6VQIKuYoB5SoxTad3uNqng=",
+        "name": "Seat 21C \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "21C",
+          "seatRow": 21,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs59OYJ-93ctQ7MhGNzhd4oV83FsTnA3h5UxVg7ztzEdBpHKwOgcKr1WWwOvghei__BBlszebVK1hi2sObwETZq--UdOF7y2f0nD6urO3N_NG96ywIMQtXCTtEqJWORCH7Ws8=",
+        "name": "Seat 21D \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "21D",
+          "seatRow": 21,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsPWAiCab81ATnK6v32JushNaelSRlPr3572lf3I281bFCMhkuLcfKEbtA592qJhYFhtKG_HxobbOG_vYlzQKvt1nt9kCcBSsyDPejRzeDuMqucRBInRfDExvthAP7gOsY3mcxKcNXwv5KsVrmNhA=",
+        "name": "Seat 21E \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "21E",
+          "seatRow": 21,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs-Tf_R-6csN5rIIMN3hJo6sWVJ0_rUkM16UPHFTOmGZJiIcO20eKipjNkvIhY0SCafOn1bofG1vhMYVAl7i9lX7ez_jeEsKvI13aMr9d8y2hrPUpZnW07jPVkenxYMq4l77U=",
+        "name": "Seat 21F \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "21F",
+          "seatRow": 21,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCso0XHXJVYbQiiAzjLJ5c0VIZn29WrLS05C1mk6ZI73bU5LKqzZ1oANJ0gr1-5KFklVbs3Mv8DJNWTOJn3vHCJ9k1-X_B3Wrcv7iswixTV2mWwusjVr6bIMQ-8vz27xcWANAKPvxmDPHWMrhypv3I=",
+        "name": "Seat 22A \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "22A",
+          "seatRow": 22,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsvY2CaFoqpYKiVALG3YwYnY0N6iOVJlRVZkAk-L_mp2e89z6ebMs_UtF7WU7c9UADGcR-HOOxW1o0WrVRWY2pqQAWjZx48fYpadWaOl-91-vtl03Gyzz59cdMvqkQ_-V3lDGfV9ZVisBndJGAgF4=",
+        "name": "Seat 22B \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "22B",
+          "seatRow": 22,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsfvdC6GBckzCN9yAqryFL3OYsu6ngE6ULkHB4o0MDQTrMEI8GExAqPzWO-WBaWdXoICdH5yjuAXujlO1JCVdpAWTzt4EWADJwi3nusxefBPpdvLDDfNOlIWVIqU0WqnoYqpnV8VsZ6ilDbx_iXfc=",
+        "name": "Seat 22C \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "22C",
+          "seatRow": 22,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsK5j1EMWchEI4iRQIRudP7QOmSsmhqrXlQhcztTXuETmDPypEFnLBAs9GGyf7AQzqnNef_Y_HAvFeHHewu8yKJBH6INSPHXtPB9p1SRGTVsviF0roKkNwpOOehj8mKew66pYJ8c1bOzDxg28YO64=",
+        "name": "Seat 22D \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "22D",
+          "seatRow": 22,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsQOl6ZnG6DWcrYfEU3QuL0Wm3QpYxHv9ZpY-SusU1OeYKpLXMdcJG4y5nUPR4RBwRXEg0_38Qy_QUadLKt25qGLuIZYAu26w-OdpIcFw7_ZP_o3uDRnVD_3vkUoswzRFJACZiYKHERHHqBtUCyL0=",
+        "name": "Seat 22E \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "22E",
+          "seatRow": 22,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsVpD9qwuegDro9b9kRa0-qQkGvzoYty3FzMoLVqC-T7UDAP1wHUyQG9C_-NTWoBnwOYytjQvoy9JFWD3UtVsWqwvK5B09gTQgcN_e8iZjPkSwlq7CCCxpaKJ7DgY1mW8ctR-I_rcCqs-uIKnQ0v0=",
+        "name": "Seat 22F \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1281.28,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "22F",
+          "seatRow": 22,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsNh7GQCxpRrRWGNX6RKymQzBUXVCkEraNyF_eaczKv9NY8sPv--6DCiFivI-rTgSgC2lqQP6KVYBSw0M02a0CuvPLOnrCNFxVokvD_Uoiile5gUYy3OXdO8CX_JESQQNinkGDjPl2Xkz-HZn6tVk=",
+        "name": "Seat 25A \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "25A",
+          "seatRow": 25,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsvPgVOLkvtu7urj0xjSY3vMZDF8RBJNyWDukHjUg3AQ7NhFbjpy5E_pVXVbpu-iBM1wQV0cQPwpLV6HVa3Gaw9Dz68xfxqxHYTTJXG-j9QA5UL5Iq0xXi0FVoOovlx9FXUIIVVLBR81rzdPIPBKk=",
+        "name": "Seat 25B \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "25B",
+          "seatRow": 25,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsKigbMbOkZ3yWneUIeDqaUoyUpCARSCGtdZKqTwk1vNevkGL2dK6NL5cLVHX63vu_g687ShBtQaeYlVo_ozwzdTvrqaRZ1C_H3pjiciuc7HrxvHXxH6h_HyS5T_qDT-Hzbvk=",
+        "name": "Seat 25C \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "25C",
+          "seatRow": 25,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCs4xDaaLd5tFebds3bH1cPd9fLyLzs4mDkYKfIVrPYUEzox19oksO_N5RMmfONCq8L7XJsJISrMIgaFiUyD7bp2wvCl5FFHaFAIOmc4cZWKujSt9ODLe-7lNrgbczLc0tdDJc=",
+        "name": "Seat 25D \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "25D",
+          "seatRow": 25,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsh3H4rPfTBKAae2oh2jBuZB7LSpQe7GnQwFbmjhWYPCUOGU2trZndwef6SDnMZrtIR9hwvHdWb7kd_rSqntWnalLWuJfkYlJWmWkURsXNKfbRQFIFTDaCmTThqYsDTAWoMdema7JOdIqCwMtsfPo=",
+        "name": "Seat 25E \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "25E",
+          "seatRow": 25,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsdvmkw73vcXHxlOEwt0pAS1zR9Z6Ucwpvxib5hfSmNZDCoRfyBm80NNONdCTqFZs2iaKK5HuSDNgvFcWFG3jLY1XojFLj7CUZqCrkPC8d3wjJlZlzGxjlzr3B8upgYnIq42JcopIPb-48XDoWXKY=",
+        "name": "Seat 25F \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "25F",
+          "seatRow": 25,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCskg5TtA5-gPoTvKvQigakVFizr3tzeGFTRH83lPe0N6inRZfyUMBj85DjmY3OOMhVPtB_N8hqFNBnzGLhi6JRxgU3UuuD8_Hog-wV20G6XG0I5gLitz0mmm4q87tRX7ja5ZCArbf9pxrHg_FSypg=",
+        "name": "Seat 26A \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "26A",
+          "seatRow": 26,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsJOf2mVZRPKlUPB4fq_dd8t-e9lROnj6-p4d2DWzdNH_b6brgiHTcLHZUe37NVzQzfDPNl7q6xBsHSO4PixlxTMQKJA8SUSaS0FxQ9u08Z6f6as09_L--8zFLOi6jNwf6JFllp8I6kAD-QCZroz8=",
+        "name": "Seat 26B \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "B",
+          "seatNumber": "26B",
+          "seatRow": 26,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsTy_reeaZyrJE0bu1g4pjAwOy6XlGfASR6N8pbVXBH1k7Rxa7S3ktsBzKxARcGm5zuEypojIC622NAAjsmYzgNvB9IAkgh0mMv_nc_cXEJISEGVS_-joO5M4IIYEz9mN-_OHf0un4iULtyKNjLsM=",
+        "name": "Seat 26C \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "C",
+          "seatNumber": "26C",
+          "seatRow": 26,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCstqV5K_nj-XwIHzlZp_vqgqdZeaBUAxXBQEO1oL6kjxiiNmP4wj_2-ZfCyFgxCRxztoC8tHIlTDYGGp_IGP2IHKaSlAfoSrhMkgtRNDjcdZs-pDsx4vtDXDKS-iqyo-1ikXPEsQEHD9BQzvzbK0g=",
+        "name": "Seat 26D \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "aisle",
+          "seatColumn": "D",
+          "seatNumber": "26D",
+          "seatRow": 26,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsAhJqjXxbCf67aVjZqcO4EW0k3Hrg84qlqRMdlzptk9c4_KBs_91mIkdhj_wnwGUUvLbRjsl3-4rCe-CdfWMnX9km1OPS8A4m6clNSjtDfy7zA1Yf-dwHRH0QFbUxRQIL263FlJ4w66yfiBDra7c=",
+        "name": "Seat 26E \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "middle",
+          "seatColumn": "E",
+          "seatNumber": "26E",
+          "seatRow": 26,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsJEQO9gP0mZ7ZeKv2csLZGsIpyhLA6JLo8rfaQds2Rfea5ZFg4IgoU1h5rzLx4SWJcHPxNUuUkhkItQ2lo1Nr5I_aUp4JTMXvPzqxQzkZf09YbZzizmebJW-XL8kAoUWx0H1lww2Bjz6rGK38L7s=",
+        "name": "Seat 26F \u2014 Standard (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 1067.73,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "26F",
+          "seatRow": 26,
+          "seatType": "standard"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCssFAHrQgRTC-0YYQrZM155gNRI3fTrvnmSqRSJqIAlvmLC6KSZE5jVnfBvRMFythZ8vmdxdCRv1kQUnS8yq_Tu4WbN-nMwdKLbPIfWwpxRoLxJYXSSrxpYY-FDb37Di_N3ug=",
+        "name": "Seat 30A \u2014 Window (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": false,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "30A",
+          "seatRow": 30,
+          "seatType": "window"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsgW3urRPZYBNhMpEMDOFzAoBjK4g3C8EA4yNPqIo28D-rQr6ZusylkkKoLlVPRYvrijzeeMYB7hLXgO9tdGWCqxEYaEVWDDBg56iOaUY-Ma3hm9iTDUoeX-yR7JBEtANj8SHCBjEl1893ZjsFJS8=",
+        "name": "Seat 30F \u2014 Window (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 854.19,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "30F",
+          "seatRow": 30,
+          "seatType": "window"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsmCS6ji3qU8qg5eNfFCw5RB7yC4vNy5phNO9Tzp7Kq1s0QM7DU66jZNm5kZFe2ilbwlNCKKCUlVxEiarTrOVA32R3aobQX_N3G8_qNT8JDxckvS98EnCotqO6WS3OOPAPYgp0XshodIw2DM0gfvM=",
+        "name": "Seat 31A \u2014 Window (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 854.19,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "A",
+          "seatNumber": "31A",
+          "seatRow": 31,
+          "seatType": "window"
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsk1U4Md4gjXMeb1PpU80ACXHSz9oERT-a-8FdDiZnj8Hm_7ijEywDCThVuiA8GjSxTRpab6iMHu0tDxuEE7F6eVaNwbLd5DFn7W5S89oiz_7V0B0Ko-svNRZsryw29qbRdCQj4bZm87N2LoiVY0U=",
+        "name": "Seat 31F \u2014 Window (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 854.19,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "seat",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "seat": {
+          "available": true,
+          "position": "window",
+          "seatColumn": "F",
+          "seatNumber": "31F",
+          "seatRow": 31,
+          "seatType": "window"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "category": "baggage",
+      "label": "Extra Baggage",
+      "services": [
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsfpD7duicJq5ViUuGPgaMFJDQB9CcbHnvztiAr2rIeazm_KGSlLIqKimZdlNqtFsoCurE2TU4AfT8LQaWIfCR7y8JrIad305eAVbUG5D2NwBhwYQ7K92j7VicsTAzhjQQWXd6zABaHuBTyFbyB4sC7mA=",
+        "name": "Checked Bag 23kg (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 3737.07,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "baggage",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "baggage": {
+          "bagType": "checked",
+          "maxBagsAllowed": 3,
+          "maxQuantity": 1,
+          "pieces": 1,
+          "weightKg": 23
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsvOHrHFzsPPVO5ZlOk4SX_rS3x1P7jPT3b8IQSLTeRONDsgZVWFCtatBgKb5YozO2GXxoSEuHzQiKPzNSncKwM1jrfjq57jVkBY_sZshBiSbt7J4BnzZsnArSR5Jw2ffQySCaJKlhkbb9PXPx3yJakMY=",
+        "name": "Checked Bag 32kg (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 5872.54,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "baggage",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "baggage": {
+          "bagType": "checked",
+          "maxBagsAllowed": 3,
+          "maxQuantity": 2,
+          "pieces": 1,
+          "weightKg": 32
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsFXRvIzY0AzCcWRP2AAbzCEN3qd9c9R3gkYZ253Xkyw5_uPeiRmZ-7X7XhO8tg-dSOWm8Efwnkh511mQeE3hT6Z3hEAGHaf3g0_ETf7es64PZwf4ixx9xGv2y38hP7P4_yOxO5rbo37Xue-zwRtGsplI=",
+        "name": "Extra Cabin Bag 10kg (PNQ\u2192BOM)",
+        "pricing": {
+         "display": {
+          "amount": 2135.47,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "baggage",
+        "passengerType": "ALL",
+        "segmentKey": "39573338",
+        "metadata": {
+         "baggage": {
+          "bagType": "cabin",
+          "maxBagsAllowed": 1,
+          "maxQuantity": 1,
+          "pieces": 1,
+          "weightKg": 10
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsZuFNVEOJ1mybp_qpB652UMv7hAqXId_ebY2hp7Z0_zKUWWkpI9BrBPVWwRQnVrzmVb6U0L3PGFNYp7G-JZCb7Ji1Xkb-2CQJAmv1FE4gi9QRvUTyAXyc5OIF8Wmtdrg9TGn-H-l0O_I8G2eM8OVx-dk=",
+        "name": "Checked Bag 23kg (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 3737.07,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "baggage",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "baggage": {
+          "bagType": "checked",
+          "maxBagsAllowed": 3,
+          "maxQuantity": 1,
+          "pieces": 1,
+          "weightKg": 23
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCsLFlLCOtawDNcywDVSKtMqx1bpIA0S2Bem0Yvm6qjNo_hwN-sRWlsspjvZsMGhKk66XifTft1P9p-PJmcz3lPzVMg4lwqwR4gADuNK_cFZhIcglJcSSiqOZEY9hevWbJgx_ht4p4aT7qaCprDbpUxuGU=",
+        "name": "Checked Bag 32kg (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 5872.54,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "baggage",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "baggage": {
+          "bagType": "checked",
+          "maxBagsAllowed": 3,
+          "maxQuantity": 2,
+          "pieces": 1,
+          "weightKg": 32
+         }
+        }
+       },
+       {
+        "serviceId": "AwJ2MQAAAABq9kCspAsid_ID-6G79WKR24Kyi7SkvVk0Q7VFIO0fDduDBqEiBBI7LD_b4jmnqpezzYBUDiFW_3GGeV8-2p0C3yUVA4IsyhOmm4sCM-qEQUNApXNpogLaaeINi9BNOqnekBGgSSXktA6NYB9tmOSVPRAJ3ag=",
+        "name": "Extra Cabin Bag 10kg (BOM\u2192PNQ)",
+        "pricing": {
+         "display": {
+          "amount": 2135.47,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "category": "baggage",
+        "passengerType": "ALL",
+        "segmentKey": "3f039711",
+        "metadata": {
+         "baggage": {
+          "bagType": "cabin",
+          "maxBagsAllowed": 1,
+          "maxQuantity": 1,
+          "pieces": 1,
+          "weightKg": 10
+         }
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "paymentTypes": [
+    "ACC_CREDIT_CARD"
+   ]
+  }
+ ]
+}

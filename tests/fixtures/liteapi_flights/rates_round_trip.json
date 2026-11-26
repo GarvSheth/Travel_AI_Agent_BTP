@@ -1,0 +1,1389 @@
+{
+ "data": [
+  {
+   "journeys": [
+    {
+     "cheapestOffer": {
+      "offerId": "AwJ2MQAAAABq9kA1vOyvvFKh6E3BzUPT6USHZfHp5Gg8JQpOuApZYH1oBt7Mb1F8hEa_c0LP2UHWH7rxNfkA2CcBYLPYizbCoIOSeN_ZJPMWYkdfhCEymDfNysReWVHJiJgMMI_dMygPZo1L8D6wNBEOOsAsS1GNIXbyDHsF2jGaWYLXcPgopuvrt506odWdDInak0rjA6vWWmbhJ33tgB89n3-_yC5OVXUl8Mc8jlU_pX-EhTtM-dI5sKF-8TCV8rxSebYSvw==",
+      "expiration": "2026-11-11T22:49:40.158Z",
+      "pricing": {
+       "display": {
+        "total": 22315.64,
+        "currency": "INR",
+        "base": 16737.8,
+        "fees": 0,
+        "taxes": 5577.84,
+        "perPassenger": {
+         "adult": {
+          "base": 8368.9,
+          "currency": "INR",
+          "fees": 0,
+          "taxes": 2788.92,
+          "total": 11157.82
+         },
+         "child": {
+          "base": 6276.14,
+          "currency": "INR",
+          "fees": 0,
+          "taxes": 2092.76,
+          "total": 8368.9
+         },
+         "infant": {
+          "base": 837.1,
+          "currency": "INR",
+          "fees": 0,
+          "taxes": 278.68,
+          "total": 1115.78
+         }
+        }
+       },
+       "converted": true
+      },
+      "baggage": {
+       "hasCarryOnBag": false,
+       "hasCheckedBag": false,
+       "included": [
+        {
+         "bagType": "personal",
+         "description": "Personal item (backpack/handbag)",
+         "passengerType": "ALL",
+         "pieces": 1,
+         "pricing": {
+          "display": {
+           "amount": 0,
+           "currency": "INR"
+          },
+          "converted": true
+         },
+         "size": "40x30x20cm",
+         "weightKg": 5
+        }
+       ],
+       "paid": [
+        {
+         "bagType": "cabin",
+         "description": "Carry-on bag",
+         "passengerType": "ALL",
+         "pieces": 1,
+         "pricing": {
+          "display": {
+           "amount": 3203.2,
+           "currency": "INR"
+          },
+          "converted": true
+         },
+         "weightKg": 8
+        },
+        {
+         "bagType": "checked",
+         "description": "Checked bag 23kg",
+         "passengerType": "ALL",
+         "pieces": 1,
+         "pricing": {
+          "display": {
+           "amount": 4804.8,
+           "currency": "INR"
+          },
+          "converted": true
+         },
+         "weightKg": 23
+        }
+       ]
+      },
+      "fare": {
+       "family": "Economy Light",
+       "mixedCabin": false,
+       "mixedFareFamily": false,
+       "seatsRemaining": 9
+      },
+      "seats": {
+       "extraRoom": {
+        "description": "Not available",
+        "status": "not-offered"
+       },
+       "seatReservation": {
+        "description": "Seat selection available for purchase",
+        "pricing": {
+         "display": {
+          "amount": 1601.6,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "status": "chargeable"
+       }
+      },
+      "segmentAmenities": [
+       {
+        "aircraftType": "Airbus A320neo",
+        "amenities": [
+         {
+          "available": true,
+          "category": "wifi",
+          "chargeable": true,
+          "details": "Available for purchase",
+          "name": "Wi-Fi"
+         },
+         {
+          "available": true,
+          "category": "power",
+          "chargeable": false,
+          "name": "USB Charging"
+         },
+         {
+          "available": true,
+          "category": "entertainment",
+          "chargeable": false,
+          "details": "Via personal device",
+          "name": "Streaming Entertainment"
+         },
+         {
+          "available": true,
+          "category": "food",
+          "chargeable": true,
+          "name": "Snack Box"
+         },
+         {
+          "available": true,
+          "category": "seat_comfort",
+          "chargeable": false,
+          "details": "31 inches",
+          "name": "Seat Pitch"
+         }
+        ],
+        "segmentKey": "39573338"
+       },
+       {
+        "aircraftType": "Airbus A320neo",
+        "amenities": [
+         {
+          "available": true,
+          "category": "wifi",
+          "chargeable": true,
+          "details": "Available for purchase",
+          "name": "Wi-Fi"
+         },
+         {
+          "available": true,
+          "category": "power",
+          "chargeable": false,
+          "name": "USB Charging"
+         },
+         {
+          "available": true,
+          "category": "entertainment",
+          "chargeable": false,
+          "details": "Via personal device",
+          "name": "Streaming Entertainment"
+         },
+         {
+          "available": true,
+          "category": "food",
+          "chargeable": true,
+          "name": "Snack Box"
+         },
+         {
+          "available": true,
+          "category": "seat_comfort",
+          "chargeable": false,
+          "details": "31 inches",
+          "name": "Seat Pitch"
+         }
+        ],
+        "segmentKey": "3f039711"
+       }
+      ],
+      "segmentFares": [
+       {
+        "bookingCode": "L",
+        "cabin": "Economy",
+        "fareBasisCode": "LOWPNQ",
+        "fareFamily": "Economy Light",
+        "seatsRemaining": 9,
+        "segmentKey": "39573338"
+       },
+       {
+        "bookingCode": "L",
+        "cabin": "Economy",
+        "fareBasisCode": "LOWPNQ",
+        "fareFamily": "Economy Light",
+        "seatsRemaining": 9,
+        "segmentKey": "3f039711"
+       }
+      ],
+      "terms": {
+       "changeable": false,
+       "refundable": false,
+       "summary": [
+        {
+         "level": "warning",
+         "message": "Non-refundable ticket"
+        },
+        {
+         "level": "danger",
+         "message": "Non-changeable ticket"
+        }
+       ]
+      }
+     },
+     "offers": [
+      {
+       "offerId": "AwJ2MQAAAABq9kA1nVMLKb1ICs5crtZxoRe0-CUghzxJSnkl7Yw-u_9tXmXSGvxHb2tAtG7DLofnBIZrAop5gPVUc81kDzrdM-1EeueOkKOb1-fyJBWSpueaMLekNFvHY9QhibePfPZfMwUcgfwVdW_5JxPUqFO0QGgl6AImofvwvozre8httoZS7NNb7lJbLJIZK_iPH4Rg5wdH91odwwLLG7i0Ijmp23jho0ag8dLa0Kc-yOUgPR58IN4t1IR8uapodrj7Qw==",
+       "expiration": "2026-11-11T22:49:40.158Z",
+       "pricing": {
+        "display": {
+         "total": 22315.64,
+         "currency": "INR",
+         "base": 16737.8,
+         "fees": 0,
+         "taxes": 5577.84,
+         "perPassenger": {
+          "adult": {
+           "base": 8368.9,
+           "currency": "INR",
+           "fees": 0,
+           "taxes": 2788.92,
+           "total": 11157.82
+          },
+          "child": {
+           "base": 6276.14,
+           "currency": "INR",
+           "fees": 0,
+           "taxes": 2092.76,
+           "total": 8368.9
+          },
+          "infant": {
+           "base": 837.1,
+           "currency": "INR",
+           "fees": 0,
+           "taxes": 278.68,
+           "total": 1115.78
+          }
+         }
+        },
+        "converted": true
+       },
+       "baggage": {
+        "hasCarryOnBag": false,
+        "hasCheckedBag": false,
+        "included": [
+         {
+          "bagType": "personal",
+          "description": "Personal item (backpack/handbag)",
+          "passengerType": "ALL",
+          "pieces": 1,
+          "pricing": {
+           "display": {
+            "amount": 0,
+            "currency": "INR"
+           },
+           "converted": true
+          },
+          "size": "40x30x20cm",
+          "weightKg": 5
+         }
+        ],
+        "paid": [
+         {
+          "bagType": "cabin",
+          "description": "Carry-on bag",
+          "passengerType": "ALL",
+          "pieces": 1,
+          "pricing": {
+           "display": {
+            "amount": 3203.2,
+            "currency": "INR"
+           },
+           "converted": true
+          },
+          "weightKg": 8
+         },
+         {
+          "bagType": "checked",
+          "description": "Checked bag 23kg",
+          "passengerType": "ALL",
+          "pieces": 1,
+          "pricing": {
+           "display": {
+            "amount": 4804.8,
+            "currency": "INR"
+           },
+           "converted": true
+          },
+          "weightKg": 23
+         }
+        ]
+       },
+       "fare": {
+        "family": "Economy Light",
+        "mixedCabin": false,
+        "mixedFareFamily": false,
+        "seatsRemaining": 9
+       },
+       "seats": {
+        "extraRoom": {
+         "description": "Not available",
+         "status": "not-offered"
+        },
+        "seatReservation": {
+         "description": "Seat selection available for purchase",
+         "pricing": {
+          "display": {
+           "amount": 1601.6,
+           "currency": "INR"
+          },
+          "converted": true
+         },
+         "status": "chargeable"
+        }
+       },
+       "segmentAmenities": [
+        {
+         "aircraftType": "Airbus A320neo",
+         "amenities": [
+          {
+           "available": true,
+           "category": "wifi",
+           "chargeable": true,
+           "details": "Available for purchase",
+           "name": "Wi-Fi"
+          },
+          {
+           "available": true,
+           "category": "power",
+           "chargeable": false,
+           "name": "USB Charging"
+          },
+          {
+           "available": true,
+           "category": "entertainment",
+           "chargeable": false,
+           "details": "Via personal device",
+           "name": "Streaming Entertainment"
+          },
+          {
+           "available": true,
+           "category": "food",
+           "chargeable": true,
+           "name": "Snack Box"
+          },
+          {
+           "available": true,
+           "category": "seat_comfort",
+           "chargeable": false,
+           "details": "31 inches",
+           "name": "Seat Pitch"
+          }
+         ],
+         "segmentKey": "39573338"
+        },
+        {
+         "aircraftType": "Airbus A320neo",
+         "amenities": [
+          {
+           "available": true,
+           "category": "wifi",
+           "chargeable": true,
+           "details": "Available for purchase",
+           "name": "Wi-Fi"
+          },
+          {
+           "available": true,
+           "category": "power",
+           "chargeable": false,
+           "name": "USB Charging"
+          },
+          {
+           "available": true,
+           "category": "entertainment",
+           "chargeable": false,
+           "details": "Via personal device",
+           "name": "Streaming Entertainment"
+          },
+          {
+           "available": true,
+           "category": "food",
+           "chargeable": true,
+           "name": "Snack Box"
+          },
+          {
+           "available": true,
+           "category": "seat_comfort",
+           "chargeable": false,
+           "details": "31 inches",
+           "name": "Seat Pitch"
+          }
+         ],
+         "segmentKey": "3f039711"
+        }
+       ],
+       "segmentFares": [
+        {
+         "bookingCode": "L",
+         "cabin": "Economy",
+         "fareBasisCode": "LOWPNQ",
+         "fareFamily": "Economy Light",
+         "seatsRemaining": 9,
+         "segmentKey": "39573338"
+        },
+        {
+         "bookingCode": "L",
+         "cabin": "Economy",
+         "fareBasisCode": "LOWPNQ",
+         "fareFamily": "Economy Light",
+         "seatsRemaining": 9,
+         "segmentKey": "3f039711"
+        }
+       ],
+       "terms": {
+        "changeable": false,
+        "refundable": false,
+        "summary": [
+         {
+          "level": "warning",
+          "message": "Non-refundable ticket"
+         },
+         {
+          "level": "danger",
+          "message": "Non-changeable ticket"
+         }
+        ]
+       }
+      },
+      {
+       "offerId": "AwJ2MQAAAABq9kA1Am7gS6tAmgf1809nsehi4J5Oa_oMXqQwwW7ffCetxTXSYfcBEnpfIngldRhN9b5ecIe5nXCzaTmVnyHWpsKpwcUCgvCjSkx5DvL5msoY9K4Z4NgDD7nKuSUBGYAyz-K7rhdoK3FXGGdBrEibr6SZrkKsuBGcXY7S9FG-pllOU9Y5zyZ7EX-05XhObdLyyZM3zr0A_GnI_wNMaJhjxbQFlhf76R4HNeca0WRGADGGZACWxMP_pzSi3QY9Ag==",
+       "expiration": "2026-11-11T22:49:40.158Z",
+       "pricing": {
+        "display": {
+         "total": 27214.4,
+         "currency": "INR",
+         "base": 20410.8,
+         "fees": 0,
+         "taxes": 6803.6,
+         "perPassenger": {
+          "adult": {
+           "base": 10205.4,
+           "currency": "INR",
+           "fees": 0,
+           "taxes": 3401.8,
+           "total": 13607.2
+          },
+          "child": {
+           "base": 7654.58,
+           "currency": "INR",
+           "fees": 0,
+           "taxes": 2550.82,
+           "total": 10205.4
+          },
+          "infant": {
+           "base": 1020.75,
+           "currency": "INR",
+           "fees": 0,
+           "taxes": 339.54,
+           "total": 1360.29
+          }
+         }
+        },
+        "converted": true
+       },
+       "baggage": {
+        "hasCarryOnBag": true,
+        "hasCheckedBag": true,
+        "included": [
+         {
+          "bagType": "cabin",
+          "description": "Carry-on bag",
+          "passengerType": "ALL",
+          "pieces": 1,
+          "pricing": {
+           "display": {
+            "amount": 0,
+            "currency": "INR"
+           },
+           "converted": true
+          },
+          "size": "55x40x23cm",
+          "weightKg": 8
+         },
+         {
+          "bagType": "checked",
+          "description": "Checked bag 23kg",
+          "passengerType": "ALL",
+          "pieces": 1,
+          "pricing": {
+           "display": {
+            "amount": 0,
+            "currency": "INR"
+           },
+           "converted": true
+          },
+          "weightKg": 23
+         }
+        ]
+       },
+       "fare": {
+        "family": "Economy Standard",
+        "mixedCabin": false,
+        "mixedFareFamily": false,
+        "seatsRemaining": 9
+       },
+       "seats": {
+        "extraRoom": {
+         "description": "Extra legroom seats",
+         "pricing": {
+          "display": {
+           "amount": 4804.8,
+           "currency": "INR"
+          },
+          "converted": true
+         },
+         "status": "chargeable"
+        },
+        "seatReservation": {
+         "description": "Seat selection available for purchase",
+         "pricing": {
+          "display": {
+           "amount": 1601.6,
+           "currency": "INR"
+          },
+          "converted": true
+         },
+         "status": "chargeable"
+        }
+       },
+       "segmentAmenities": [
+        {
+         "aircraftType": "Airbus A320neo",
+         "amenities": [
+          {
+           "available": true,
+           "category": "wifi",
+           "chargeable": true,
+           "details": "Available for purchase",
+           "name": "Wi-Fi"
+          },
+          {
+           "available": true,
+           "category": "power",
+           "chargeable": false,
+           "name": "USB Charging"
+          },
+          {
+           "available": true,
+           "category": "entertainment",
+           "chargeable": false,
+           "details": "Via personal device",
+           "name": "Streaming Entertainment"
+          },
+          {
+           "available": true,
+           "category": "food",
+           "chargeable": true,
+           "name": "Snack Box"
+          },
+          {
+           "available": true,
+           "category": "seat_comfort",
+           "chargeable": false,
+           "details": "31 inches",
+           "name": "Seat Pitch"
+          }
+         ],
+         "segmentKey": "39573338"
+        },
+        {
+         "aircraftType": "Airbus A320neo",
+         "amenities": [
+          {
+           "available": true,
+           "category": "wifi",
+           "chargeable": true,
+           "details": "Available for purchase",
+           "name": "Wi-Fi"
+          },
+          {
+           "available": true,
+           "category": "power",
+           "chargeable": false,
+           "name": "USB Charging"
+          },
+          {
+           "available": true,
+           "category": "entertainment",
+           "chargeable": false,
+           "details": "Via personal device",
+           "name": "Streaming Entertainment"
+          },
+          {
+           "available": true,
+           "category": "food",
+           "chargeable": true,
+           "name": "Snack Box"
+          },
+          {
+           "available": true,
+           "category": "seat_comfort",
+           "chargeable": false,
+           "details": "31 inches",
+           "name": "Seat Pitch"
+          }
+         ],
+         "segmentKey": "3f039711"
+        }
+       ],
+       "segmentFares": [
+        {
+         "bookingCode": "Y",
+         "cabin": "Economy",
+         "fareBasisCode": "YOWPNQ",
+         "fareFamily": "Economy Standard",
+         "seatsRemaining": 9,
+         "segmentKey": "39573338"
+        },
+        {
+         "bookingCode": "Y",
+         "cabin": "Economy",
+         "fareBasisCode": "YOWPNQ",
+         "fareFamily": "Economy Standard",
+         "seatsRemaining": 9,
+         "segmentKey": "3f039711"
+        }
+       ],
+       "terms": {
+        "changeable": true,
+        "refundable": false,
+        "summary": [
+         {
+          "level": "warning",
+          "message": "Non-refundable ticket"
+         },
+         {
+          "level": "info",
+          "message": "Changes permitted with fee"
+         },
+         {
+          "level": "info",
+          "message": "Change fee applies \u2014 exact amount confirmed at change"
+         }
+        ],
+        "hasChangeFee": true
+       }
+      }
+     ],
+     "isCheapest": true,
+     "journeyKey": "0aa9960a2a4db6ce",
+     "legDurations": [
+      {
+       "dayChange": 0,
+       "direction": "OUTBOUND",
+       "duration": {
+        "iso8601": "PT54M",
+        "minutes": 54
+       },
+       "overnightFlight": false
+      },
+      {
+       "dayChange": 0,
+       "direction": "INBOUND",
+       "duration": {
+        "iso8601": "PT54M",
+        "minutes": 54
+       },
+       "overnightFlight": false
+      }
+     ],
+     "parameters": {
+      "adults": 0,
+      "children": 0,
+      "infants": 0
+     },
+     "segments": [
+      {
+       "arrivalTime": "2026-12-14T08:09:00",
+       "carrier": {
+        "marketingCode": "ND",
+        "marketingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+        "marketingName": "Nuit\u00e9e Air",
+        "operatingCode": "ND",
+        "operatingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+        "operatingName": "Nuit\u00e9e Air"
+       },
+       "departureTime": "2026-12-14T07:15:00",
+       "originCode": "PNQ",
+       "destinationCode": "BOM",
+       "direction": "OUTBOUND",
+       "duration": {
+        "iso8601": "PT0H54M",
+        "minutes": 54
+       },
+       "flight": {
+        "marketingNumber": "2445",
+        "operatingNumber": "2445"
+       },
+       "segmentKey": "39573338",
+       "originName": "Pune International Airport",
+       "destinationName": "Chhatrapati Shivaji Maharaj International Airport",
+       "stopCount": 0
+      },
+      {
+       "arrivalTime": "2026-12-16T17:59:00",
+       "carrier": {
+        "marketingCode": "ND",
+        "marketingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+        "marketingName": "Nuit\u00e9e Air",
+        "operatingCode": "ND",
+        "operatingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+        "operatingName": "Nuit\u00e9e Air"
+       },
+       "departureTime": "2026-12-16T17:05:00",
+       "originCode": "BOM",
+       "destinationCode": "PNQ",
+       "direction": "INBOUND",
+       "duration": {
+        "iso8601": "PT0H54M",
+        "minutes": 54
+       },
+       "flight": {
+        "marketingNumber": "2294",
+        "operatingNumber": "2294"
+       },
+       "segmentKey": "3f039711",
+       "originName": "Chhatrapati Shivaji Maharaj International Airport",
+       "destinationName": "Pune International Airport",
+       "stopCount": 0
+      }
+     ],
+     "timestamp": "2026-11-11T22:39:40.159Z",
+     "totalDuration": {
+      "iso8601": "PT1H48M",
+      "minutes": 108
+     }
+    },
+    {
+     "cheapestOffer": {
+      "offerId": "AwJ2MQAAAABq9kA1KFNr1bbLQ4bbOt8ctFBN5QwOCJ-DrKU6SMZlQkHtps2nOrA5ZD64ErJPoHeMW-t611ic0yl0_WEjbqAWzyq4zdalcBrfnEd7XiKGOR0i0bxezpwVPj7qlSxthXE4KPwPq_PLHU8YsDwssVGzRvMvin_XdEy2e1eckoFMdwy0c7DXaC1htuWJvpBBR0jPNc5ZxUDMYp1_jfAoU0QPCsQDNDdzs41Scwk4AzGK8p8qwlgZ16WALi27CX66Mw==",
+      "expiration": "2026-11-11T22:49:49.534Z",
+      "pricing": {
+       "display": {
+        "total": 164945.66,
+        "currency": "INR",
+        "base": 92679.3,
+        "fees": 0,
+        "taxes": 72266.36,
+        "perPassenger": {
+         "adult": {
+          "base": 46339.65,
+          "currency": "INR",
+          "fees": 0,
+          "taxes": 36133.18,
+          "total": 82472.83
+         },
+         "child": {
+          "base": 0,
+          "currency": "INR",
+          "fees": 0,
+          "taxes": 0,
+          "total": 0
+         },
+         "infant": {
+          "base": 0,
+          "currency": "INR",
+          "fees": 0,
+          "taxes": 0,
+          "total": 0
+         }
+        }
+       },
+       "converted": true
+      },
+      "baggage": {
+       "hasCarryOnBag": false,
+       "hasCheckedBag": true,
+       "included": [
+        {
+         "bagType": "checked",
+         "description": "Checked bag",
+         "passengerType": "ALL",
+         "pieces": 1,
+         "pricing": {
+          "display": {
+           "amount": 0,
+           "currency": "INR"
+          },
+          "converted": true
+         },
+         "unit": "kg",
+         "weightKg": 25
+        }
+       ]
+      },
+      "fare": {
+       "family": "Spicejet Economy Class",
+       "mixedCabin": false,
+       "mixedFareFamily": false,
+       "seatsRemaining": 4,
+       "features": [
+        {
+         "type": "priority_check_in",
+         "status": "included",
+         "description": "Priority check-in included",
+         "segments": [
+          {
+           "segmentKey": "a30a60ca",
+           "status": "included"
+          },
+          {
+           "segmentKey": "8824b2fd",
+           "status": "included"
+          },
+          {
+           "segmentKey": "3cfdde5f",
+           "status": "included"
+          },
+          {
+           "segmentKey": "d251be57",
+           "status": "included"
+          }
+         ]
+        }
+       ]
+      },
+      "seats": {
+       "seatReservation": {
+        "description": "Seat selection not available",
+        "status": "not-offered"
+       }
+      },
+      "segmentAmenities": [
+       {
+        "aircraftType": "737",
+        "amenities": [
+         {
+          "available": false,
+          "category": "wifi",
+          "name": "Wi-Fi"
+         },
+         {
+          "available": false,
+          "category": "food",
+          "name": "Food"
+         }
+        ],
+        "segmentKey": "a30a60ca"
+       },
+       {
+        "aircraftType": "737",
+        "amenities": [
+         {
+          "available": false,
+          "category": "wifi",
+          "name": "Wi-Fi"
+         },
+         {
+          "available": false,
+          "category": "food",
+          "name": "Food"
+         }
+        ],
+        "segmentKey": "8824b2fd"
+       },
+       {
+        "aircraftType": "737",
+        "amenities": [
+         {
+          "available": false,
+          "category": "wifi",
+          "name": "Wi-Fi"
+         },
+         {
+          "available": false,
+          "category": "food",
+          "name": "Food"
+         }
+        ],
+        "segmentKey": "3cfdde5f"
+       },
+       {
+        "aircraftType": "32S",
+        "amenities": [
+         {
+          "available": false,
+          "category": "wifi",
+          "name": "Wi-Fi"
+         },
+         {
+          "available": false,
+          "category": "food",
+          "name": "Food"
+         }
+        ],
+        "segmentKey": "d251be57"
+       }
+      ],
+      "segmentFares": [
+       {
+        "bookingCode": "K",
+        "cabin": "Economy",
+        "fareBasisCode": "KOWSG",
+        "fareFamily": "Spicejet Economy Class",
+        "seatsRemaining": 4,
+        "segmentKey": "a30a60ca"
+       },
+       {
+        "bookingCode": "K",
+        "cabin": "Economy",
+        "fareBasisCode": "KOWSG",
+        "fareFamily": "Spicejet Economy Class",
+        "seatsRemaining": 4,
+        "segmentKey": "8824b2fd"
+       },
+       {
+        "bookingCode": "K",
+        "cabin": "Economy",
+        "fareBasisCode": "KOWSG",
+        "fareFamily": "Spicejet Economy Class",
+        "seatsRemaining": 4,
+        "segmentKey": "3cfdde5f"
+       },
+       {
+        "bookingCode": "K",
+        "cabin": "Economy",
+        "fareBasisCode": "KOWSG",
+        "fareFamily": "Spicejet Economy Class",
+        "seatsRemaining": 4,
+        "segmentKey": "d251be57"
+       }
+      ],
+      "terms": {
+       "changeable": true,
+       "refundable": false,
+       "summary": [
+        {
+         "level": "danger",
+         "message": "Non-refundable"
+        },
+        {
+         "level": "success",
+         "message": "Changes allowed"
+        }
+       ]
+      },
+      "loyaltyProgramsSupported": true
+     },
+     "connections": [
+      {
+       "arrivalAirportCode": "GOI",
+       "arrivalAirportName": "Goa Dabolim International Airport",
+       "arrivalTime": "2026-12-14T14:55:00",
+       "changeAirport": false,
+       "departureAirportCode": "GOI",
+       "departureAirportName": "Goa Dabolim International Airport",
+       "departureTime": "2026-12-14T15:55:00",
+       "direction": "OUTBOUND",
+       "duration": {
+        "iso8601": "PT1H",
+        "minutes": 60
+       },
+       "overnight": false
+      },
+      {
+       "arrivalAirportCode": "DEL",
+       "arrivalAirportName": "Indira Gandhi International Airport",
+       "arrivalTime": "2026-12-16T08:45:00",
+       "changeAirport": false,
+       "departureAirportCode": "DEL",
+       "departureAirportName": "Indira Gandhi International Airport",
+       "departureTime": "2026-12-16T09:50:00",
+       "direction": "INBOUND",
+       "duration": {
+        "iso8601": "PT1H5M",
+        "minutes": 65
+       },
+       "overnight": false
+      }
+     ],
+     "offers": [
+      {
+       "offerId": "AwJ2MQAAAABq9kA1JBB2a68PXyO91s7LYmxlTBzUAY_wlaJ6Ne4bDz02jw9lq0fJUQnCJ9hEnSWhvy6dteRxz-wDNS_KQETCX3ovS2pwCHiq75SrIxoDOdTVjbo3MhXm30hWNdv39DNOTZ0bTi7utNTnYdUrJBysaoEIFT_U6P5Ksk0H6U7vvi3p1K70tjnOPMThh2RJhpxo2tcNk8fLFRF0yzsdL9CSMJFK8VxLc_7hn3s7N8lVCy5TwY2mCC3TEzxxN8BieA==",
+       "expiration": "2026-11-11T22:49:49.534Z",
+       "pricing": {
+        "display": {
+         "total": 164945.66,
+         "currency": "INR",
+         "base": 92679.3,
+         "fees": 0,
+         "taxes": 72266.36,
+         "perPassenger": {
+          "adult": {
+           "base": 46339.65,
+           "currency": "INR",
+           "fees": 0,
+           "taxes": 36133.18,
+           "total": 82472.83
+          },
+          "child": {
+           "base": 0,
+           "currency": "INR",
+           "fees": 0,
+           "taxes": 0,
+           "total": 0
+          },
+          "infant": {
+           "base": 0,
+           "currency": "INR",
+           "fees": 0,
+           "taxes": 0,
+           "total": 0
+          }
+         }
+        },
+        "converted": true
+       },
+       "baggage": {
+        "hasCarryOnBag": false,
+        "hasCheckedBag": true,
+        "included": [
+         {
+          "bagType": "checked",
+          "description": "Checked bag",
+          "passengerType": "ALL",
+          "pieces": 1,
+          "pricing": {
+           "display": {
+            "amount": 0,
+            "currency": "INR"
+           },
+           "converted": true
+          },
+          "unit": "kg",
+          "weightKg": 25
+         }
+        ]
+       },
+       "fare": {
+        "family": "Spicejet Economy Class",
+        "mixedCabin": false,
+        "mixedFareFamily": false,
+        "seatsRemaining": 4,
+        "features": [
+         {
+          "type": "priority_check_in",
+          "status": "included",
+          "description": "Priority check-in included",
+          "segments": [
+           {
+            "segmentKey": "a30a60ca",
+            "status": "included"
+           },
+           {
+            "segmentKey": "8824b2fd",
+            "status": "included"
+           },
+           {
+            "segmentKey": "3cfdde5f",
+            "status": "included"
+           },
+           {
+            "segmentKey": "d251be57",
+            "status": "included"
+           }
+          ]
+         }
+        ]
+       },
+       "seats": {
+        "seatReservation": {
+         "description": "Seat selection not available",
+         "status": "not-offered"
+        }
+       },
+       "segmentAmenities": [
+        {
+         "aircraftType": "737",
+         "amenities": [
+          {
+           "available": false,
+           "category": "wifi",
+           "name": "Wi-Fi"
+          },
+          {
+           "available": false,
+           "category": "food",
+           "name": "Food"
+          }
+         ],
+         "segmentKey": "a30a60ca"
+        },
+        {
+         "aircraftType": "737",
+         "amenities": [
+          {
+           "available": false,
+           "category": "wifi",
+           "name": "Wi-Fi"
+          },
+          {
+           "available": false,
+           "category": "food",
+           "name": "Food"
+          }
+         ],
+         "segmentKey": "8824b2fd"
+        },
+        {
+         "aircraftType": "737",
+         "amenities": [
+          {
+           "available": false,
+           "category": "wifi",
+           "name": "Wi-Fi"
+          },
+          {
+           "available": false,
+           "category": "food",
+           "name": "Food"
+          }
+         ],
+         "segmentKey": "3cfdde5f"
+        },
+        {
+         "aircraftType": "32S",
+         "amenities": [
+          {
+           "available": false,
+           "category": "wifi",
+           "name": "Wi-Fi"
+          },
+          {
+           "available": false,
+           "category": "food",
+           "name": "Food"
+          }
+         ],
+         "segmentKey": "d251be57"
+        }
+       ],
+       "segmentFares": [
+        {
+         "bookingCode": "K",
+         "cabin": "Economy",
+         "fareBasisCode": "KOWSG",
+         "fareFamily": "Spicejet Economy Class",
+         "seatsRemaining": 4,
+         "segmentKey": "a30a60ca"
+        },
+        {
+         "bookingCode": "K",
+         "cabin": "Economy",
+         "fareBasisCode": "KOWSG",
+         "fareFamily": "Spicejet Economy Class",
+         "seatsRemaining": 4,
+         "segmentKey": "8824b2fd"
+        },
+        {
+         "bookingCode": "K",
+         "cabin": "Economy",
+         "fareBasisCode": "KOWSG",
+         "fareFamily": "Spicejet Economy Class",
+         "seatsRemaining": 4,
+         "segmentKey": "3cfdde5f"
+        },
+        {
+         "bookingCode": "K",
+         "cabin": "Economy",
+         "fareBasisCode": "KOWSG",
+         "fareFamily": "Spicejet Economy Class",
+         "seatsRemaining": 4,
+         "segmentKey": "d251be57"
+        }
+       ],
+       "terms": {
+        "changeable": true,
+        "refundable": false,
+        "summary": [
+         {
+          "level": "danger",
+          "message": "Non-refundable"
+         },
+         {
+          "level": "success",
+          "message": "Changes allowed"
+         }
+        ]
+       },
+       "loyaltyProgramsSupported": true
+      }
+     ],
+     "isCheapest": false,
+     "journeyKey": "b3d9ce13f478c8c6",
+     "legDurations": [
+      {
+       "dayChange": 0,
+       "direction": "OUTBOUND",
+       "duration": {
+        "iso8601": "PT3H25M",
+        "minutes": 205
+       },
+       "overnightFlight": false
+      },
+      {
+       "dayChange": 0,
+       "direction": "INBOUND",
+       "duration": {
+        "iso8601": "PT5H45M",
+        "minutes": 345
+       },
+       "overnightFlight": false
+      }
+     ],
+     "parameters": {
+      "adults": 0,
+      "children": 0,
+      "infants": 0
+     },
+     "segments": [
+      {
+       "arrivalTime": "2026-12-14T14:55:00",
+       "carrier": {
+        "marketingCode": "H1",
+        "marketingLogo": "https://assets.nuitee.flights/static/images/airlines/H1.png",
+        "marketingName": "Hahn Air Systems",
+        "operatingCode": "H1",
+        "operatingLogo": "https://assets.nuitee.flights/static/images/airlines/H1.png",
+        "operatingName": "Hahn Air Systems"
+       },
+       "departureTime": "2026-12-14T13:55:00",
+       "originCode": "PNQ",
+       "destinationCode": "GOI",
+       "direction": "OUTBOUND",
+       "duration": {
+        "iso8601": "PT1H",
+        "minutes": 60
+       },
+       "flight": {
+        "marketingNumber": "991",
+        "operatingNumber": "991"
+       },
+       "segmentKey": "a30a60ca",
+       "originName": "Pune International Airport",
+       "destinationName": "Goa Dabolim International Airport",
+       "stopCount": 0
+      },
+      {
+       "arrivalTime": "2026-12-14T17:20:00",
+       "carrier": {
+        "marketingCode": "H1",
+        "marketingLogo": "https://assets.nuitee.flights/static/images/airlines/H1.png",
+        "marketingName": "Hahn Air Systems",
+        "operatingCode": "H1",
+        "operatingLogo": "https://assets.nuitee.flights/static/images/airlines/H1.png",
+        "operatingName": "Hahn Air Systems"
+       },
+       "departureTime": "2026-12-14T15:55:00",
+       "originCode": "GOI",
+       "destinationCode": "BOM",
+       "direction": "OUTBOUND",
+       "duration": {
+        "iso8601": "PT1H25M",
+        "minutes": 85
+       },
+       "flight": {
+        "marketingNumber": "961",
+        "operatingNumber": "961"
+       },
+       "segmentKey": "8824b2fd",
+       "originName": "Goa Dabolim International Airport",
+       "destinationName": "Chhatrapati Shivaji Maharaj International Airport",
+       "stopCount": 0
+      },
+      {
+       "arrivalTime": "2026-12-16T08:45:00",
+       "carrier": {
+        "marketingCode": "H1",
+        "marketingLogo": "https://assets.nuitee.flights/static/images/airlines/H1.png",
+        "marketingName": "Hahn Air Systems",
+        "operatingCode": "H1",
+        "operatingLogo": "https://assets.nuitee.flights/static/images/airlines/H1.png",
+        "operatingName": "Hahn Air Systems"
+       },
+       "departureTime": "2026-12-16T06:25:00",
+       "originCode": "BOM",
+       "destinationCode": "DEL",
+       "direction": "INBOUND",
+       "duration": {
+        "iso8601": "PT2H20M",
+        "minutes": 140
+       },
+       "flight": {
+        "marketingNumber": "948",
+        "operatingNumber": "948"
+       },
+       "segmentKey": "3cfdde5f",
+       "originName": "Chhatrapati Shivaji Maharaj International Airport",
+       "destinationName": "Indira Gandhi International Airport",
+       "stopCount": 0
+      },
+      {
+       "arrivalTime": "2026-12-16T12:10:00",
+       "carrier": {
+        "marketingCode": "H1",
+        "marketingLogo": "https://assets.nuitee.flights/static/images/airlines/H1.png",
+        "marketingName": "Hahn Air Systems",
+        "operatingCode": "H1",
+        "operatingLogo": "https://assets.nuitee.flights/static/images/airlines/H1.png",
+        "operatingName": "Hahn Air Systems"
+       },
+       "departureTime": "2026-12-16T09:50:00",
+       "originCode": "DEL",
+       "destinationCode": "PNQ",
+       "direction": "INBOUND",
+       "duration": {
+        "iso8601": "PT2H20M",
+        "minutes": 140
+       },
+       "flight": {
+        "marketingNumber": "889",
+        "operatingNumber": "889"
+       },
+       "segmentKey": "d251be57",
+       "originName": "Indira Gandhi International Airport",
+       "destinationName": "Pune International Airport",
+       "stopCount": 0
+      }
+     ],
+     "timestamp": "2026-11-11T22:39:49.534Z",
+     "totalDuration": {
+      "iso8601": "PT9H10M",
+      "minutes": 550
+     }
+    }
+   ],
+   "sortMetadata": {
+    "best": {
+     "journeyKey": "0aa9960a2a4db6ce",
+     "offerId": "AwJ2MQAAAABq9kA1vOyvvFKh6E3BzUPT6USHZfHp5Gg8JQpOuApZYH1oBt7Mb1F8hEa_c0LP2UHWH7rxNfkA2CcBYLPYizbCoIOSeN_ZJPMWYkdfhCEymDfNysReWVHJiJgMMI_dMygPZo1L8D6wNBEOOsAsS1GNIXbyDHsF2jGaWYLXcPgopuvrt506odWdDInak0rjA6vWWmbhJ33tgB89n3-_yC5OVXUl8Mc8jlU_pX-EhTtM-dI5sKF-8TCV8rxSebYSvw==",
+     "price": 22315.64,
+     "currency": "INR"
+    },
+    "duration": {
+     "journeyKey": "0aa9960a2a4db6ce",
+     "offerId": "AwJ2MQAAAABq9kA1vOyvvFKh6E3BzUPT6USHZfHp5Gg8JQpOuApZYH1oBt7Mb1F8hEa_c0LP2UHWH7rxNfkA2CcBYLPYizbCoIOSeN_ZJPMWYkdfhCEymDfNysReWVHJiJgMMI_dMygPZo1L8D6wNBEOOsAsS1GNIXbyDHsF2jGaWYLXcPgopuvrt506odWdDInak0rjA6vWWmbhJ33tgB89n3-_yC5OVXUl8Mc8jlU_pX-EhTtM-dI5sKF-8TCV8rxSebYSvw==",
+     "price": 22315.64,
+     "currency": "INR"
+    },
+    "price": {
+     "journeyKey": "0aa9960a2a4db6ce",
+     "offerId": "AwJ2MQAAAABq9kA1vOyvvFKh6E3BzUPT6USHZfHp5Gg8JQpOuApZYH1oBt7Mb1F8hEa_c0LP2UHWH7rxNfkA2CcBYLPYizbCoIOSeN_ZJPMWYkdfhCEymDfNysReWVHJiJgMMI_dMygPZo1L8D6wNBEOOsAsS1GNIXbyDHsF2jGaWYLXcPgopuvrt506odWdDInak0rjA6vWWmbhJ33tgB89n3-_yC5OVXUl8Mc8jlU_pX-EhTtM-dI5sKF-8TCV8rxSebYSvw==",
+     "price": 22315.64,
+     "currency": "INR"
+    },
+    "stops": {
+     "journeyKey": "0aa9960a2a4db6ce",
+     "offerId": "AwJ2MQAAAABq9kA1vOyvvFKh6E3BzUPT6USHZfHp5Gg8JQpOuApZYH1oBt7Mb1F8hEa_c0LP2UHWH7rxNfkA2CcBYLPYizbCoIOSeN_ZJPMWYkdfhCEymDfNysReWVHJiJgMMI_dMygPZo1L8D6wNBEOOsAsS1GNIXbyDHsF2jGaWYLXcPgopuvrt506odWdDInak0rjA6vWWmbhJ33tgB89n3-_yC5OVXUl8Mc8jlU_pX-EhTtM-dI5sKF-8TCV8rxSebYSvw==",
+     "price": 22315.64,
+     "currency": "INR"
+    }
+   }
+  }
+ ]
+}

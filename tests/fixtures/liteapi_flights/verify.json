@@ -1,0 +1,216 @@
+{
+ "data": [
+  {
+   "journey": {
+    "expiration": "2026-11-11T22:56:48.099Z",
+    "timestamp": "2026-11-11T22:41:28.928Z",
+    "pricing": {
+     "display": {
+      "total": 11157.82,
+      "currency": "INR",
+      "base": 8368.9,
+      "fees": 0,
+      "taxes": 2788.92,
+      "perPassenger": {
+       "adult": {
+        "base": 8368.9,
+        "currency": "INR",
+        "fees": 0,
+        "taxes": 2788.92,
+        "total": 11157.82
+       },
+       "child": {
+        "base": 6276.14,
+        "currency": "INR",
+        "fees": 0,
+        "taxes": 2092.76,
+        "total": 8368.9
+       },
+       "infant": {
+        "base": 837.1,
+        "currency": "INR",
+        "fees": 0,
+        "taxes": 278.68,
+        "total": 1115.78
+       }
+      }
+     },
+     "converted": true
+    },
+    "baggage": {
+     "hasCarryOnBag": false,
+     "hasCheckedBag": false,
+     "included": [
+      {
+       "bagType": "personal",
+       "description": "Personal item (backpack/handbag)",
+       "passengerType": "ALL",
+       "pieces": 1,
+       "pricing": {
+        "display": {
+         "amount": 0,
+         "currency": "INR"
+        },
+        "converted": true
+       },
+       "size": "40x30x20cm",
+       "weightKg": 5
+      }
+     ],
+     "paid": [
+      {
+       "bagType": "cabin",
+       "description": "Carry-on bag",
+       "passengerType": "ALL",
+       "pieces": 1,
+       "pricing": {
+        "display": {
+         "amount": 3203.2,
+         "currency": "INR"
+        },
+        "converted": true
+       },
+       "weightKg": 8
+      },
+      {
+       "bagType": "checked",
+       "description": "Checked bag 23kg",
+       "passengerType": "ALL",
+       "pieces": 1,
+       "pricing": {
+        "display": {
+         "amount": 4804.8,
+         "currency": "INR"
+        },
+        "converted": true
+       },
+       "weightKg": 23
+      }
+     ]
+    },
+    "fare": {
+     "family": "Economy Light",
+     "mixedCabin": false,
+     "mixedFareFamily": false,
+     "seatsRemaining": 9
+    },
+    "journeyKey": "0aa9960a2a4db6ce",
+    "passengers": {
+     "adults": 1,
+     "children": 0,
+     "infants": 0
+    },
+    "seats": {
+     "extraRoom": {
+      "description": "Not available",
+      "status": "not-offered"
+     },
+     "seatReservation": {
+      "description": "Seat selection available for purchase",
+      "pricing": {
+       "display": {
+        "amount": 1601.6,
+        "currency": "INR"
+       },
+       "converted": true
+      },
+      "status": "chargeable"
+     }
+    },
+    "segmentFares": [
+     {
+      "bookingCode": "L",
+      "cabin": "Economy",
+      "fareBasisCode": "LOWPNQ",
+      "fareFamily": "Economy Light",
+      "seatsRemaining": 9,
+      "segmentKey": "39573338"
+     },
+     {
+      "bookingCode": "L",
+      "cabin": "Economy",
+      "fareBasisCode": "LOWPNQ",
+      "fareFamily": "Economy Light",
+      "seatsRemaining": 9,
+      "segmentKey": "3f039711"
+     }
+    ],
+    "segments": [
+     {
+      "arrivalTime": "2026-12-14T08:09:00",
+      "carrier": {
+       "marketingCode": "ND",
+       "marketingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+       "marketingName": "Nuit\u00e9e Air",
+       "operatingCode": "ND",
+       "operatingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+       "operatingName": "Nuit\u00e9e Air"
+      },
+      "departureTime": "2026-12-14T07:15:00",
+      "originCode": "PNQ",
+      "destinationCode": "BOM",
+      "direction": "OUTBOUND",
+      "duration": {
+       "iso8601": "PT0H54M",
+       "minutes": 54
+      },
+      "flight": {
+       "marketingNumber": "2445",
+       "operatingNumber": "2445"
+      },
+      "segmentKey": "39573338",
+      "originName": "Pune International Airport",
+      "destinationName": "Chhatrapati Shivaji Maharaj International Airport",
+      "stopCount": 0
+     },
+     {
+      "arrivalTime": "2026-12-16T17:59:00",
+      "carrier": {
+       "marketingCode": "ND",
+       "marketingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+       "marketingName": "Nuit\u00e9e Air",
+       "operatingCode": "ND",
+       "operatingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+       "operatingName": "Nuit\u00e9e Air"
+      },
+      "departureTime": "2026-12-16T17:05:00",
+      "originCode": "BOM",
+      "destinationCode": "PNQ",
+      "direction": "INBOUND",
+      "duration": {
+       "iso8601": "PT0H54M",
+       "minutes": 54
+      },
+      "flight": {
+       "marketingNumber": "2294",
+       "operatingNumber": "2294"
+      },
+      "segmentKey": "3f039711",
+      "originName": "Chhatrapati Shivaji Maharaj International Airport",
+      "destinationName": "Pune International Airport",
+      "stopCount": 0
+     }
+    ],
+    "terms": {
+     "changeable": false,
+     "refundable": false,
+     "summary": [
+      {
+       "level": "warning",
+       "message": "Non-refundable ticket"
+      },
+      {
+       "level": "danger",
+       "message": "Non-changeable ticket"
+      }
+     ]
+    }
+   },
+   "changes": {
+    "cabinChanged": false,
+    "fareChanged": false,
+    "priceChanged": false
+   }
+  }
+ ]
+}

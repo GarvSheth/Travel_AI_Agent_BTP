@@ -26,6 +26,8 @@ class CredentialManager:
 
     @property
     def REQUIRED_KEYS(self) -> list[str]:
+        if self.provider == "openrouter":
+            return ["OPENROUTER_API_KEY"]
         return REQUIRED_KEYS
 
     def _derive_key(self, password: str, salt: bytes) -> bytes:

@@ -1,4 +1,5 @@
-"""LangGraph workflow: extract -> validate -> (ask -> await answer -> extract ...) | finalize.
+"""LangGraph workflow: extract -> validate -> (ask -> await answer -> extract ...)
+-> choose_tasks (flights / accommodation / itinerary) -> finalize.
 
 The app compiles it with ``workflow_checkpointer("input")`` (MongoDB, namespace
 ``workflow:input``) and runs it on the conversation's shared thread id.
@@ -16,6 +17,7 @@ from services.checkpointing import CheckpointNotFound, thread_config
 from workflows.input_pipeline.nodes import (
     ask_question_node,
     await_answer_node,
+    choose_tasks_node,
     extract_node,
     finalize_node,
     validate_node,
@@ -32,7 +34,11 @@ def route_after_validation(state: InputPipelineState) -> str:
         trip = TripExtraction.model_validate(state.get("trip_extraction") or {})
         if validate_trip(trip).unfilled_optional_fields:
             return "ask_question"
-    return "finalize"
+    return "finalize" if state.get("tasks_chosen") else "choose_tasks"
+
+
+def route_after_tasks(state: InputPipelineState) -> str:
+    return "finalize" if state.get("tasks_chosen") else "choose_tasks"
 
 
 def build_input_graph(checkpointer=None):
@@ -41,14 +47,18 @@ def build_input_graph(checkpointer=None):
     builder.add_node("validate", validate_node)
     builder.add_node("ask_question", ask_question_node)
     builder.add_node("await_answer", await_answer_node)
+    builder.add_node("choose_tasks", choose_tasks_node)
     builder.add_node("finalize", finalize_node)
 
     builder.add_edge(START, "extract")
     builder.add_edge("extract", "validate")
     builder.add_conditional_edges(
         "validate", route_after_validation,
-        {"ask_question": "ask_question", "finalize": "finalize"},
+        {"ask_question": "ask_question", "choose_tasks": "choose_tasks",
+         "finalize": "finalize"},
     )
+    builder.add_conditional_edges("choose_tasks", route_after_tasks,
+                                  ["choose_tasks", "finalize"])
     builder.add_edge("ask_question", "await_answer")
     builder.add_edge("await_answer", "extract")
     builder.add_edge("finalize", END)
@@ -56,28 +66,47 @@ def build_input_graph(checkpointer=None):
 
 
 class TurnResult:
-    """Outcome of one user turn: either a question to show or the final payload."""
+    """Outcome of one user turn: either a question to show or the final payload.
 
-    def __init__(self, question: Optional[str], payload: Optional[OrchestratorInput]):
+    kind "text" = answer by typing; kind "tasks" = pick from ``options`` (TRIP_TASKS
+    keys, ``labels`` for display, ``default`` pre-selected) and answer with a list.
+    """
+
+    def __init__(self, question: Optional[str], payload: Optional[OrchestratorInput],
+                 kind: str = "text", options: Optional[list] = None,
+                 labels: Optional[dict] = None, default: Optional[list] = None):
         self.question = question
         self.payload = payload
+        self.kind = kind
+        self.options = list(options or [])
+        self.labels = dict(labels or {})
+        self.default = list(default or [])
 
     @property
     def complete(self) -> bool:
         return self.payload is not None
 
 
+def _question(value: dict) -> TurnResult:
+    return TurnResult(question=value["question"], payload=None,
+                      kind=value.get("kind", "text"), options=value.get("options"),
+                      labels=value.get("labels"), default=value.get("default"))
+
+
 def _to_turn_result(result: dict) -> TurnResult:
     interrupts = result.get("__interrupt__")
     if interrupts:
-        return TurnResult(question=interrupts[0].value["question"], payload=None)
+        return _question(interrupts[0].value)
     return TurnResult(
         question=None,
         payload=OrchestratorInput.model_validate(result["final_payload"]),
     )
 
 
-def start_conversation(graph, thread_id: str, prompt: str) -> TurnResult:
+def start_conversation(graph, thread_id: str, prompt: str,
+                       user_profile: Optional[dict] = None) -> TurnResult:
+    """``user_profile``: what earlier chats taught us about this user (snapshot; the
+    chat always overrides it)."""
     prompt = (prompt or "").strip()
     if not prompt:
         raise ValueError("Travel prompt cannot be empty.")
@@ -90,11 +119,14 @@ def start_conversation(graph, thread_id: str, prompt: str) -> TurnResult:
         "optional_prompted": False,
         "status": "collecting_input",
         "final_payload": None,
+        "user_profile": dict(user_profile or {}),
+        "profile_note": None,
     }
     return _to_turn_result(graph.invoke(initial, thread_config(thread_id)))
 
 
-def submit_answer(graph, thread_id: str, answer: str) -> TurnResult:
+def submit_answer(graph, thread_id: str, answer) -> TurnResult:
+    """``answer``: text, or a list of task keys for a "tasks" question."""
     return _to_turn_result(graph.invoke(Command(resume=answer), thread_config(thread_id)))
 
 
@@ -114,7 +146,7 @@ def current_turn(graph, thread_id: str) -> TurnResult:
         return _to_turn_result(snap.values)
     interrupts = [i for task in snap.tasks for i in task.interrupts]
     if interrupts:
-        return TurnResult(question=interrupts[0].value["question"], payload=None)
+        return _question(interrupts[0].value)
     return _to_turn_result(graph.invoke(None, config))
 
 
@@ -126,7 +158,8 @@ def restore_turn(graph, thread_id: str) -> TurnResult:
     return current_turn(graph, thread_id)
 
 
-def handle_user_message(graph, thread_id: str, text: str, turn_index: int) -> TurnResult:
+def handle_user_message(graph, thread_id: str, text, turn_index: int,
+                        user_profile: Optional[dict] = None) -> TurnResult:
     """Process the user's `turn_index`-th message (0 = initial prompt) exactly once.
 
     If the graph already consumed this turn (e.g. a Streamlit rerun replays it),
@@ -135,5 +168,5 @@ def handle_user_message(graph, thread_id: str, text: str, turn_index: int) -> Tu
     if _consumed_user_turns(graph, thread_id) > turn_index:
         return current_turn(graph, thread_id)
     if turn_index == 0:
-        return start_conversation(graph, thread_id, text)
+        return start_conversation(graph, thread_id, text, user_profile)
     return submit_answer(graph, thread_id, text)

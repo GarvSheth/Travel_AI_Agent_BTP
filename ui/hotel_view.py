@@ -4,9 +4,12 @@ Used by the chat page (streamlit_app.py) and the Hotel Finder page.
 """
 from __future__ import annotations
 
+import logging
 import os
 
 import streamlit as st
+
+log = logging.getLogger(__name__)
 
 
 @st.cache_resource(show_spinner=False)
@@ -15,27 +18,50 @@ def _init_llm(key: str) -> None:
     initialize_client(key)
 
 
-def _guard(call):
-    """Run a workflow call; turn unexpected failures into an error outcome."""
-    from agents.hotel_agent import HotelWorkflowOutcome
+def restore_hotel_workflow(thread_id: str):
+    """Saved outcome of a standalone hotel run (conversations started before the trip
+    orchestrator existed, namespace workflow:hotel), or None.
 
-    try:
-        _init_llm(os.getenv("GEMINI_API_KEY", ""))
-        return call()
-    except Exception as exc:  # the graph reports expected failures itself
-        return HotelWorkflowOutcome(thread_id="", status="error", error=str(exc))
-
-
-def start_hotel_workflow(request):
-    """Start the LangGraph hotel workflow. Returns a HotelWorkflowOutcome."""
-    from agents.hotel_agent import search_hotels
-    return _guard(lambda: search_hotels(request))
+    New conversations run the hotel agent inside the orchestrator: see ui/trip_view.py.
+    Errors (MongoDB unavailable, ...) propagate so the caller can report them.
+    """
+    from agents.hotel_agent import get_hotel_outcome
+    return get_hotel_outcome(thread_id)
 
 
-def resume_hotel_workflow(thread_id: str, answer: str):
-    """Answer the location question on the same graph thread."""
-    from agents.hotel_agent import resume_hotel_search
-    return _guard(lambda: resume_hotel_search(thread_id, answer))
+NO_PREFERENCE = "No preference"
+
+
+def render_star_picker(outcome, key: str = "stars"):
+    """Clickable star choices for the star-category question (multi-select + Continue).
+
+    Returns the chosen stars when Continue is clicked ([] = no preference), else None.
+    """
+    labels = {f"{s:g}★": float(s) for s in outcome.options}
+    picked = st.pills("Hotel star category", list(labels) + [NO_PREFERENCE],
+                      selection_mode="multi", key=f"{key}_pills",
+                      help="Pick one or more, or No preference")
+    conflict = NO_PREFERENCE in picked and len(picked) > 1
+    if conflict:
+        st.error("Choose star categories or No preference, not both.")
+    clicked = st.button("Continue", key=f"{key}_continue", type="primary",
+                        disabled=not picked or conflict)
+    if not clicked:
+        return None
+    return [] if NO_PREFERENCE in picked else sorted(labels[p] for p in picked)
+
+
+def render_star_confirm(usual: list[float], key: str = "star_confirm"):
+    """Yes / No to the usual star category from the profile.
+    Returns True (keep it), False (show the options) or None (not answered yet)."""
+    label = ", ".join(f"{s:g}★" for s in usual)
+    yes, no = st.columns(2)
+    if yes.button(f"Yes, continue with {label}", key=f"{key}_yes", type="primary",
+                  width="stretch"):
+        return True
+    if no.button("No, show me the options", key=f"{key}_no", width="stretch"):
+        return False
+    return None
 
 
 def fetch_room_offers(hotel_id: str, stay):
@@ -126,10 +152,11 @@ def book_room(prebook, guest):
         return None, str(exc)
 
 
-def render_prebook(prebook, booked: bool, on_book=None) -> None:
+def render_prebook(prebook, booked: bool, on_book=None, budget_fit=None) -> None:
     """The held room, plus the guest form and Book button until it is booked.
 
-    ``on_book(prebook, guest)`` runs once with valid guest details.
+    ``on_book(prebook, guest)`` runs once with valid guest details. ``budget_fit``:
+    services.budget.BudgetFit of the total due against the hotel budget, if any.
     """
     from agents.hotel_agent import GuestDetails
 
@@ -146,6 +173,17 @@ def render_prebook(prebook, booked: bool, on_book=None) -> None:
             st.warning("The price changed since the search; the total above is the new price.")
         if prebook.terms_changed:
             st.warning("The cancellation policy or meal plan changed since the search.")
+        if getattr(prebook, "taxes_excluded", 0):
+            st.info(f"Plus {_money(prebook.taxes_excluded, prebook.currency)} of taxes/fees "
+                    f"payable at the hotel: {_money(prebook.total_due, prebook.currency)} in "
+                    "total.")
+        if budget_fit is not None:
+            text = f"{_BUDGET_BADGE.get(budget_fit.status, '')} {budget_fit.note('hotel budget')}"
+            (st.success if budget_fit.status == "within" else st.caption
+             if budget_fit.status == "unknown" else st.warning)(text.strip())
+        if not booked:
+            st.caption("Not booked yet: the price above is confirmed for checkout. Nothing "
+                       "is reserved until you book below.")
 
         if booked:
             st.success("Booked. See the confirmation below.")
@@ -300,6 +338,7 @@ def _hotel_card(hotel, selected_key: str, reference_label: str, on_select=None) 
             m3.metric("Guest rating", _fmt(hotel.guest_rating, "/10") + reviews)
 
             st.markdown(f"**Why it matches:** {hotel.explanation or '—'}")
+            _price_line(hotel)
 
             if hotel.description:
                 with st.expander("About this hotel", expanded=False):
@@ -317,6 +356,42 @@ def _hotel_card(hotel, selected_key: str, reference_label: str, on_select=None) 
                 st.rerun()
 
 
+_BUDGET_BADGE = {"within": "✅", "slightly_over": "🟡", "over": "🟠", "far_over": "🔴",
+                 "unknown": "⚪"}
+
+
+def _price_line(hotel) -> None:
+    """Verified whole-stay price and how it compares with the hotel budget."""
+    from services.budget import BudgetFit, money
+
+    fit = BudgetFit(**hotel.budget) if getattr(hotel, "budget", None) else None
+    if getattr(hotel, "price_total", None) is not None:
+        room = f" · {hotel.price_room}" if hotel.price_room else ""
+        st.markdown(f"**Verified total for your stay:** "
+                    f"{money(hotel.price_total, hotel.price_currency)} incl. taxes{room}")
+    elif getattr(hotel, "price_note", None):
+        st.markdown("**Price:** not verified")
+    if fit is not None:
+        text = f"{_BUDGET_BADGE.get(fit.status, '')} {fit.note('hotel budget')}".strip()
+        (st.success if fit.status == "within" else
+         st.caption if fit.status == "unknown" else st.warning)(text)
+    if getattr(hotel, "price_note", None):
+        st.caption(hotel.price_note)
+
+
+def _budget_header(budget: dict | None) -> None:
+    from services.budget import money
+
+    if not budget:
+        return
+    parts = [f"{money(a['amount'], budget['currency'])} "
+             f"({a['share']:.0%}{' for ' + format(a['stars'], 'g') + '★' if a['stars'] else ''})"
+             for a in budget.get("allocations") or []]
+    st.caption(f"💰 Hotel budget for the whole stay: {' · '.join(parts)} of your "
+               f"{money(budget['total'], budget['currency'])} trip budget. Prices are "
+               "verified by re-checking each hotel's cheapest available room.")
+
+
 def render_hotel_results(result, selected_key: str = "selected_hotel_id", on_select=None) -> None:
     """Render warnings, hotel cards and the current selection.
 
@@ -330,12 +405,14 @@ def render_hotel_results(result, selected_key: str = "selected_hotel_id", on_sel
                 "lowering the minimum guest rating.")
         return
     if not result.hotels:
-        st.info(f"Found {result.candidates_found} hotels, but none met your must-haves.")
+        st.info(f"Found {result.candidates_found} hotels, but none could be recommended "
+                "(see the notes above).")
         return
 
     ref = result.location.label.split(",")[0] if result.location else ""
     near = f" near {ref}" if ref else ""
     st.markdown(f"#### Top {len(result.hotels)} of {result.candidates_found} hotels{near}")
+    _budget_header(getattr(result, "budget", None))
     if len(result.hotels) < 5:
         st.caption(f"Only {len(result.hotels)} hotel(s) matched your preferences.")
     for hotel in result.hotels:

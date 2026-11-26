@@ -18,10 +18,12 @@ class HotelState(TypedDict, total=False):
     mandatory_requirements: list[str]
     vibe: str
     star_rating: Optional[list[float]]      # None = not asked yet; [] = no preference
+    usual_stars: Optional[list[float]]      # profile's usual category; asked to confirm
     min_rating: Optional[float]
     radius: int
     adults: Optional[int]                   # travellers from the input; rooms = max(1, adults // 2)
     stay: Optional[dict]                    # {check_in, check_out, currency}; passed to the output
+    budget: Optional[dict]                  # {"total", "currency"}: the TOTAL trip budget
 
     # ── Clarification ────────────────────────────────────────────────────
     clarification_question: Optional[str]
@@ -44,6 +46,7 @@ class HotelState(TypedDict, total=False):
     hotels: list[dict[str, Any]]            # raw /data/hotels records
     facilities: Optional[dict[int, str]]
     ranked_hotels: list[dict[str, Any]]     # RankedHotel as dicts
+    hotel_prices: dict[str, dict]           # hotel_id -> verified price + budget fit
 
     # ── Output ───────────────────────────────────────────────────────────
     recommended_hotels: list[dict[str, Any]]  # RecommendedHotel as dicts

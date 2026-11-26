@@ -11,3 +11,4 @@ checkpoints.db
 dist/
 *.egg-info/
 .pytest_cache/
+tests/output/

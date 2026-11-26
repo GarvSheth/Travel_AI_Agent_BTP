@@ -43,6 +43,13 @@ class PrebookResult:
     price_changed: bool                     # priceDifferencePercent != 0
     terms_changed: bool                     # cancellation or board changed since search
     sandbox: bool = False
+    taxes_excluded: float = 0.0             # taxes / fees not in ``price`` (paid at the hotel)
+    price_difference_pct: float = 0.0       # vs. the search price
+
+    @property
+    def total_due(self) -> float:
+        """Whole stay, all rooms, including taxes and fees payable at the hotel."""
+        return round(self.price + self.taxes_excluded, 2)
 
 
 @dataclass
@@ -127,6 +134,19 @@ def parse_prebook(response: dict[str, Any], hotel_name: str) -> PrebookResult:
     except (TypeError, ValueError):
         diff = 0.0
 
+    currency = str(data.get("currency") or "")
+    excluded = 0.0
+    for rate in rates:
+        for tax in (rate.get("retailRate") or {}).get("taxesAndFees") or []:
+            if not isinstance(tax, dict) or tax.get("included") is not False:
+                continue
+            if str(tax.get("currency") or currency).upper() != currency.upper():
+                continue                    # not added up across currencies
+            try:
+                excluded += float(tax.get("amount") or 0)
+            except (TypeError, ValueError):
+                pass
+
     return PrebookResult(
         prebook_id=str(data["prebookId"]),
         hotel_id=str(data.get("hotelId") or ""),
@@ -136,12 +156,14 @@ def parse_prebook(response: dict[str, Any], hotel_name: str) -> PrebookResult:
         check_in=str(data.get("checkin") or ""),
         check_out=str(data.get("checkout") or ""),
         price=float(data.get("price") or 0),
-        currency=str(data.get("currency") or ""),
+        currency=currency,
         refundable=_refundable((first.get("cancellationPolicies") or {}).get("refundableTag")),
         rooms=max(1, len({r.get("occupancyNumber") for r in rates}) if rates else 1),
         price_changed=diff != 0,
         terms_changed=bool(data.get("cancellationChanged") or data.get("boardChanged")),
         sandbox=bool(response.get("sandbox")),
+        taxes_excluded=round(excluded, 2),
+        price_difference_pct=diff,
     )
 
 

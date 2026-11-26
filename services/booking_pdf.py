@@ -156,3 +156,111 @@ def generate_booking_confirmation_pdf(booking_details) -> bytes:
 
     doc.build(story)
     return buf.getvalue()
+
+
+# ── Flights ──────────────────────────────────────────────────────────────────
+
+def _flight_time(iso: str) -> str:
+    from datetime import datetime
+    try:
+        return datetime.fromisoformat(iso).strftime("%a %d %b %Y, %H:%M")
+    except (TypeError, ValueError):
+        return iso or NA
+
+
+def generate_flight_confirmation_pdf(details) -> bytes:
+    """Render a FlightBookingDetails as an A4 PDF and return its bytes."""
+    d = details
+    buf = BytesIO()
+    doc = SimpleDocTemplate(buf, pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm,
+                            topMargin=16 * mm, bottomMargin=16 * mm,
+                            title=f"Flight booking {d.booking_ref or d.booking_id}",
+                            author=APP_NAME)
+    ss = getSampleStyleSheet()
+    body = ParagraphStyle("body", parent=ss["BodyText"], fontSize=9.5, leading=13)
+    small = ParagraphStyle("small", parent=body, fontSize=8, leading=11, textColor=MUTED)
+    label = ParagraphStyle("label", parent=body, fontName="Helvetica-Bold", textColor=MUTED)
+    h1 = ParagraphStyle("h1", parent=ss["Title"], fontSize=20, textColor=BRAND, spaceAfter=2)
+    h2 = ParagraphStyle("h2", parent=ss["Heading2"], fontSize=12, textColor=BRAND,
+                        spaceBefore=10, spaceAfter=4)
+    brand = ParagraphStyle("brand", parent=body, fontName="Helvetica-Bold", fontSize=11,
+                           textColor=BRAND, alignment=TA_CENTER)
+    banner = ParagraphStyle("banner", parent=body, fontName="Helvetica-Bold", fontSize=11,
+                            textColor=colors.white, alignment=TA_CENTER)
+
+    def kv_table(rows):
+        t = Table([[_p(k, label), _p(v if v not in (None, "", []) else NA, body)]
+                   for k, v in rows], colWidths=[48 * mm, None])
+        t.setStyle(TableStyle([
+            ("VALIGN", (0, 0), (-1, -1), "TOP"),
+            ("LINEBELOW", (0, 0), (-1, -2), 0.25, colors.HexColor("#D9DEE5")),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), 4), ("TOPPADDING", (0, 0), (-1, -1), 4),
+        ]))
+        return t
+
+    title = "Flight Booking Confirmation" if d.is_confirmed else "Flight Booking"
+    story = [_p(APP_NAME.upper(), brand), Spacer(1, 4), _p(title, h1)]
+    if d.status in ("CANCELLED", "CANCELLED_WITH_CHARGES", "FAILED"):
+        status = d.status.replace("_", " ").lower()
+        t = Table([[_p(f"Booking {status}. This is not a valid ticket.", banner)]],
+                  colWidths=[None])
+        t.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), TEST_RED),
+                               ("TOPPADDING", (0, 0), (-1, -1), 6),
+                               ("BOTTOMPADDING", (0, 0), (-1, -1), 6)]))
+        story += [Spacer(1, 4), t]
+    if d.sandbox:
+        t = Table([[_p("TEST BOOKING - sandbox environment. No real ticket was issued "
+                       "and nothing was charged.", banner)]], colWidths=[None])
+        t.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), TEST_RED),
+                               ("TOPPADDING", (0, 0), (-1, -1), 6),
+                               ("BOTTOMPADDING", (0, 0), (-1, -1), 6)]))
+        story += [Spacer(1, 4), t]
+
+    story += [Spacer(1, 8), kv_table([
+        ("Booking reference", d.booking_ref),
+        ("Booking ID", d.booking_id),
+        ("Status", d.status),
+        ("Airline PNR", ", ".join(d.airline_pnrs)),
+        ("Confirmation ID", d.confirmation_id),
+        ("Booked on", d.created_at),
+    ])]
+
+    story.append(_p("Flights", h2))
+    if d.segments:
+        head = [_p(h, label) for h in ("", "Flight", "From", "Departs", "To", "Arrives")]
+        rows = [[_p("Return" if s.direction == "INBOUND" else "Outbound", body),
+                 _p(f"{s.flight_number} {s.airline}".strip(), body), _p(s.origin, body),
+                 _p(_flight_time(s.departure_time), body), _p(s.destination, body),
+                 _p(_flight_time(s.arrival_time), body)] for s in d.segments]
+        t = Table([head] + rows, colWidths=[21 * mm, 34 * mm, 13 * mm, None, 13 * mm, None])
+        t.setStyle(TableStyle([
+            ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#EEF3F8")),
+            ("GRID", (0, 0), (-1, -1), 0.25, colors.HexColor("#D9DEE5")),
+            ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ]))
+        story.append(t)
+    else:
+        story.append(_p(NA, body))
+
+    story += [_p("Passengers", h2), kv_table([
+        ("Passengers", ", ".join(d.passengers)),
+        ("Tickets", "; ".join(d.ticket_numbers)),
+        ("Contact", d.contact_name),
+        ("Email", d.contact_email),
+    ])]
+    rules = []
+    if d.refundable is not None:
+        rules.append("Refundable" if d.refundable else "Non-refundable")
+    if d.changeable is not None:
+        rules.append("changeable" if d.changeable else "non-changeable")
+    story += [_p("Payment and fare rules", h2), kv_table([
+        ("Total amount", _money(d.total, d.currency)),
+        ("Payment status", d.payment_status),
+        ("Fare rules", ", ".join(rules)),
+    ])]
+    story += [Spacer(1, 12), _p(
+        f"This document is a booking summary generated by {APP_NAME} from the booking "
+        "record. It is not an airline e-ticket. Please keep the booking reference and "
+        "airline PNR for check-in and any enquiries.", small)]
+    doc.build(story)
+    return buf.getvalue()

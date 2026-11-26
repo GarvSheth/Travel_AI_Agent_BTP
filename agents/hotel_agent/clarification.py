@@ -46,6 +46,9 @@ Decide one status:
   or similar place inside the destination. Put a short, geocodable place name in
   location_query (e.g. "IIM Ahmedabad", "Juhu Beach", "Jaipur International Airport").
   Resolve relative phrases using the destination ("the airport" -> "<city> airport").
+  Spell place names correctly as they appear on maps, fixing the traveller's typos
+  ("clok tower" -> "Clock Tower", "mehrangarh fort" -> "Mehrangarh Fort"), and if the
+  destination itself is misspelled use its correct spelling ("Jodhur" -> "Jodhpur").
 - "city_centre": the traveller wants the city centre / downtown, or says they have no
   preference / anywhere is fine. location_query = "".
 - "unclear": no usable location preference has been given yet, or the latest answer is

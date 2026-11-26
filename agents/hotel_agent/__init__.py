@@ -18,6 +18,7 @@ from .booking import (
 from .graph import (
     HotelWorkflowOutcome,
     build_hotel_graph,
+    get_hotel_outcome,
     resume_hotel_search,
     search_hotels,
 )
@@ -41,6 +42,7 @@ __all__ = [
     "StayDetails",
     "build_hotel_graph",
     "get_booking_details",
+    "get_hotel_outcome",
     "hotel_request_from_trip",
     "resume_hotel_search",
     "search_hotels",

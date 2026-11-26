@@ -56,7 +56,7 @@ def build_orchestrator_prompt(
     party = f" ({', '.join(ex.traveler_details)})" if ex.traveler_details else ""
 
     tasks: list[str] = []
-    if "transport" in requested_tasks:
+    if "flights" in requested_tasks:
         tasks.append(_transport_section(len(tasks) + 1, ex))
     if "accommodation" in requested_tasks:
         tasks.append(_accommodation_section(len(tasks) + 1, ex, nights))

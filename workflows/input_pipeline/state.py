@@ -17,5 +17,9 @@ class InputPipelineState(TypedDict, total=False):
     validation_errors: list[str]
     rejected_updates: list[dict]          # LLM values that failed schema checks this turn
     optional_prompted: bool               # optional preferences are offered at most once
+    tasks_chosen: bool                    # the user picked flights / accommodation / itinerary
     status: str                           # "collecting_input" | "complete"
     final_payload: Optional[dict]         # OrchestratorInput.model_dump() once complete
+    user_profile: dict                    # learned profile snapshot taken at chat start
+                                          # (services/user_profile.profile_context)
+    profile_note: Optional[str]           # "From your profile ..." shown with the next question

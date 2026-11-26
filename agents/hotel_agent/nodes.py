@@ -2,7 +2,7 @@
 
     clarify_accommodation_location -> (collect_location_answer -> clarify ...)
     -> clarify_star_rating -> resolve_location -> search_hotels -> load_facilities -> rank_hotels
-    -> get_hotel_details -> prepare_output
+    -> verify_prices -> get_hotel_details -> prepare_output
 
 Nodes return only the keys they change. ``warnings`` uses an additive reducer,
 so each node returns just its new warnings. Failures that make the whole search
@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import logging
 import math
+import re
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
 from typing import Any
@@ -21,18 +22,49 @@ from langgraph.types import interrupt
 from config.settings import (
     HOTEL_LOCATION_MAX_KM_FROM_CITY,
     HOTEL_MAX_LOCATION_CLARIFICATIONS,
+    HOTEL_OVER_BUDGET_FALLBACK,
+    HOTEL_PREBOOK_WORKERS,
+    HOTEL_PRICE_CHECK_LIMIT,
     HOTEL_SEARCH_LIMIT,
+    HOTEL_STAR_OPTIONS,
     HOTEL_TOP_N,
 )
+from services import budget as budgeting
+from schemas.trip_schema import parse_star_categories
 from services.geocoding import GeocodingError, GeoLocation, geocode
 from services.hotel_provider.nuitee_client import NuiteeAPIError, NuiteeAuthError, NuiteeClient
 
-from .agent import HotelAgent, RecommendedHotel
-from .clarification import decide_accommodation_location, parse_star_answer
+from .agent import HotelAgent, RecommendedHotel, stay_from_state
+from .clarification import clean_stars, decide_accommodation_location, parse_star_answer
 from .ranking import HotelRankingError, distance_km, haversine_km, rank_hotels
 from .state import HotelState
 
 logger = logging.getLogger(__name__)
+
+
+def star_label(stars: list[float]) -> str:
+    """[4.0, 5.0] -> "4★, 5★"; [] -> "No preference"."""
+    return ", ".join(f"{s:g}★" for s in stars) if stars else "No preference"
+
+
+_YES = re.compile(r"^\s*(y|yes|yeah|yep|yup|sure|ok|okay|continue|same|go ahead|haan|ha)\b",
+                  re.IGNORECASE)
+
+
+def confirm_answer(answer, usual: list[float]) -> list[float] | None:
+    """Answer to "continue with your usual stars?": the stars to use, or None to ask.
+
+    True / "yes" -> usual; a list or typed stars ("no, 5 star") -> those; else None.
+    """
+    if isinstance(answer, bool):
+        return list(usual) if answer else None
+    if isinstance(answer, list):
+        return clean_stars(answer) or None
+    text = str(answer or "")
+    named = clean_stars(parse_star_categories(text))
+    if named:
+        return named
+    return list(usual) if _YES.match(text) else None
 
 
 def _valid(loc: GeoLocation | None) -> bool:
@@ -123,13 +155,32 @@ class HotelWorkflowNodes:
         node from the top on resume; here that only re-reads the question.
         """
         question = state["clarification_question"]
-        answer = str(interrupt({"question": question}) or "").strip()
+        answer = str(interrupt({"question": question, "kind": "text"}) or "").strip()
         logger.info("Accommodation location answer: %r", answer)
         history = list(state.get("clarification_history") or [])
         history.append({"question": question, "answer": answer or "(no answer)"})
         return {"user_location_answer": answer,
                 "clarification_history": history,
                 "clarification_attempts": state.get("clarification_attempts", 0) + 1}
+
+    def confirm_usual_stars_node(self, state: HotelState) -> dict:
+        """The profile has a usual star category and this trip named none: confirm it.
+
+        Yes -> use it. No -> clarify_star_rating shows the usual options. A typed
+        answer that names stars ("no, 5 star") uses those. No LLM involved.
+        """
+        usual = clean_stars(state.get("usual_stars") or [])
+        if state.get("star_rating") is not None or not usual:
+            return {}
+        label = star_label(usual)
+        answer = interrupt({"question": f"You usually stay in {label} hotels. Do you want to "
+                                        f"continue with {label} this time?",
+                            "kind": "star_confirm", "options": usual})
+        stars = confirm_answer(answer, usual)
+        logger.info("Usual stars %s confirmed? answer=%r -> %s", usual, answer, stars)
+        if stars is None:
+            return {"star_answer": "no"}
+        return {"star_rating": stars, "star_answer": star_label(stars)}
 
     def clarify_star_rating_node(self, state: HotelState) -> dict:
         """Ask which star category the user wants, unless it is already known.
@@ -143,16 +194,23 @@ class HotelWorkflowNodes:
         question = state.get("star_question") or (
             f"Which hotel star category would you like in {city}: 3-star, 4-star, "
             "5-star, or no preference?")
-        answer = str(interrupt({"question": question}) or "").strip()
+        answer = interrupt({"question": question, "kind": "star_rating",
+                            "options": list(HOTEL_STAR_OPTIONS)})
         logger.info("Star category answer: %r", answer)
+
+        if isinstance(answer, list):            # options picked in the UI: no LLM needed
+            stars = clean_stars(answer)
+            return {"star_rating": stars, "star_answer": star_label(stars)}
+
+        text = str(answer or "").strip()        # typed answer: let the LLM read it
         try:
-            stars = parse_star_answer(answer, llm=self._llm)
+            stars = parse_star_answer(text, llm=self._llm)
         except Exception as exc:  # unparseable answer: search without a star filter
             logger.warning("Star answer not understood: %s", exc)
-            return {"star_rating": [], "star_answer": answer,
+            return {"star_rating": [], "star_answer": text,
                     "warnings": ["Couldn't understand the star preference; showing all "
                                  "star categories."]}
-        return {"star_rating": stars, "star_answer": answer}
+        return {"star_rating": stars, "star_answer": text}
 
     # ── 2. Coordinates ──────────────────────────────────────────────────
 
@@ -233,7 +291,7 @@ class HotelWorkflowNodes:
                 vibe=state.get("vibe", ""),
                 facilities=state.get("facilities"),
                 reference=(state["latitude"], state["longitude"]),
-                top_n=HOTEL_TOP_N,
+                top_n=max(HOTEL_TOP_N, HOTEL_PRICE_CHECK_LIMIT),   # shortlist to price
                 llm=self._llm,
                 star_filter=state.get("star_rating") or None,
             )
@@ -243,13 +301,114 @@ class HotelWorkflowNodes:
             return {"error": str(exc)}
         return {"ranked_hotels": [asdict(r) for r in ranked]}
 
-    # ── 5. Describe ─────────────────────────────────────────────────────
+    # ── 5. Verify prices against the budget ─────────────────────────────
+
+    def verify_prices_node(self, state: HotelState) -> dict:
+        """Price the shortlist for real, then keep and order hotels by preference match
+        and budget suitability.
+
+        1. One /hotels/rates call for the shortlisted hotels (availability + offers).
+        2. Prebook (reprice) each available hotel's cheapest offer; the prebook price
+           plus taxes payable at the hotel is the authoritative whole-stay price.
+        3. Compare it with the hotel budget for that hotel's star category
+           (services/budget.py, soft boundary) and re-rank.
+        Nothing is booked: a prebook only re-checks the price.
+        """
+        ranked = state.get("ranked_hotels") or []
+        stay = stay_from_state(state)
+        if not ranked or stay is None:
+            return {"ranked_hotels": ranked[:HOTEL_TOP_N]}
+
+        trip_budget = state.get("budget") or {}
+        total, currency = trip_budget.get("total"), trip_budget.get("currency") or stay.currency
+        stars_of = {str(h["id"]): h.get("stars") for h in state["hotels"]}
+        shortlist = ranked[:HOTEL_PRICE_CHECK_LIMIT]
+        agent = HotelAgent(self.client)
+
+        try:
+            rates = agent.get_rates([r["hotel_id"] for r in shortlist], stay)
+        except (NuiteeAPIError, ValueError) as exc:
+            logger.warning("Live rates failed: %s", exc)
+            return {"ranked_hotels": ranked[:HOTEL_TOP_N],
+                    "warnings": ["Couldn't check live prices right now, so these hotels are "
+                                 "ranked by preference only and their prices aren't verified."]}
+
+        available = [r for r in shortlist if rates[r["hotel_id"]].offers]
+        no_rooms = [r["hotel_name"] for r in shortlist if not rates[r["hotel_id"]].offers]
+
+        def reprice(r: dict) -> dict:
+            name = r["hotel_name"]
+            for offer in rates[r["hotel_id"]].offers[:2]:   # cheapest; next one if it's gone
+                try:
+                    pb = agent.prebook(offer.offer_id, name)
+                except (NuiteeAPIError, ValueError) as exc:
+                    logger.warning("Prebook (reprice) failed for %s: %s", name, exc)
+                    continue
+                notes = []
+                if pb.price_changed:
+                    notes.append(f"Price changed by {pb.price_difference_pct:+g}% since search.")
+                if pb.taxes_excluded:
+                    notes.append(f"Includes {budgeting.money(pb.taxes_excluded, pb.currency)} "
+                                 "of taxes/fees payable at the hotel.")
+                return {"price_total": pb.total_due, "price_currency": pb.currency,
+                        "price_verified": True, "price_room": pb.room_name,
+                        "price_note": " ".join(notes) or None}
+            return {"price_total": None, "price_currency": None, "price_verified": False,
+                    "price_room": None,
+                    "price_note": "Rooms are listed for your dates, but the price couldn't "
+                                  "be confirmed right now."}
+
+        with ThreadPoolExecutor(max_workers=max(1, min(HOTEL_PREBOOK_WORKERS,
+                                                       len(available)))) as pool:
+            priced = dict(zip([r["hotel_id"] for r in available], pool.map(reprice, available)))
+
+        kept, far_over = [], []
+        for r in available:
+            info = priced[r["hotel_id"]]
+            allocation = budgeting.hotel_allocation(total, stars_of.get(r["hotel_id"]))
+            fit = budgeting.assess(info["price_total"], info["price_currency"],
+                                   allocation, currency)
+            info["budget"] = fit.to_dict()
+            (kept if fit.allowed(r["match_score"]) else far_over).append((r, fit))
+
+        warnings = []
+        if no_rooms:
+            warnings.append(f"No rooms for your dates at {len(no_rooms)} shortlisted "
+                            f"hotel(s): {', '.join(no_rooms)}.")
+        dropped = list(far_over)
+        if dropped:
+            warnings.append(f"Left out {len(dropped)} hotel(s) whose verified price is too far "
+                            "above your hotel budget: "
+                            + ", ".join(f"{r['hotel_name']} ({budgeting.money(f.price, f.currency)})"
+                                        for r, f in dropped) + ".")
+        if not kept and dropped:
+            dropped.sort(key=lambda pair: pair[1].price or float("inf"))
+            kept = dropped[:HOTEL_OVER_BUDGET_FALLBACK]
+            warnings.append("None of the hotels fits your hotel budget, so here are the "
+                            "closest ones. Their prices are over budget, as shown on each.")
+
+        if not kept and not dropped:
+            warnings.append("None of the shortlisted hotels has rooms for your dates. Try "
+                            "other dates or another star category.")
+        kept.sort(key=lambda pair: budgeting.budget_rank_key(pair[0]["match_score"], pair[1]))
+        final = []
+        for rank, (r, _) in enumerate(kept[:HOTEL_TOP_N], start=1):
+            final.append({**r, "rank": rank})
+        print(f"[hotel_agent] verify_prices: {len(shortlist)} shortlisted, "
+              f"{len(available)} available, "
+              f"{sum(1 for p in priced.values() if p['price_verified'])} repriced, "
+              f"{len(final)} kept", flush=True)
+        return {"ranked_hotels": final, "hotel_prices": priced, "warnings": warnings}
+
+    # ── 6. Describe ─────────────────────────────────────────────────────
 
     def get_hotel_details_node(self, state: HotelState) -> dict:
         """Build the top hotels and fetch their Ask-API descriptions concurrently."""
         by_id = {str(h["id"]): h for h in state["hotels"]}
         reference = (state["latitude"], state["longitude"])
-        hotels = [_build(r, by_id[r["hotel_id"]], reference) for r in state["ranked_hotels"]]
+        prices = state.get("hotel_prices") or {}
+        hotels = [_build(r, by_id[r["hotel_id"]], reference, prices.get(r["hotel_id"]))
+                  for r in state["ranked_hotels"]]
         agent = HotelAgent(self.client)    # asks HOTEL_DESCRIPTION_QUESTION via /data/hotel/ask
 
         def fetch(hotel: RecommendedHotel) -> None:
@@ -264,7 +423,7 @@ class HotelWorkflowNodes:
                 list(pool.map(fetch, hotels))
         return {"recommended_hotels": [asdict(h) for h in hotels]}
 
-    # ── 6. Output ───────────────────────────────────────────────────────
+    # ── 7. Output ───────────────────────────────────────────────────────
 
     def prepare_output_node(self, state: HotelState) -> dict:
         out = {
@@ -277,8 +436,10 @@ class HotelWorkflowNodes:
         return out
 
 
-def _build(ranked: dict, hotel: dict[str, Any], reference: tuple[float, float]) -> RecommendedHotel:
+def _build(ranked: dict, hotel: dict[str, Any], reference: tuple[float, float],
+           price: dict | None = None) -> RecommendedHotel:
     return RecommendedHotel(
+        **(price or {}),
         hotel_id=ranked["hotel_id"],
         name=ranked["hotel_name"],
         rank=ranked["rank"],

@@ -1,0 +1,290 @@
+{
+ "data": [
+  {
+   "booking": {
+    "bookingId": "01a1ccc6-4dc9-75cb-bfe5-d9ebe3342d64",
+    "bookingRef": "FH-26B-CJ9AORMQ",
+    "status": "CONFIRMED",
+    "timestamp": "2026-11-11T22:41:48.688Z",
+    "journey": {
+     "journeyKey": "0aa9960a2a4db6ce",
+     "segments": [
+      {
+       "arrivalTime": "2026-12-14T08:09:00",
+       "carrier": {
+        "marketingCode": "ND",
+        "marketingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+        "marketingName": "Nuit\u00e9e Air",
+        "operatingCode": "ND",
+        "operatingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+        "operatingName": "Nuit\u00e9e Air"
+       },
+       "departureTime": "2026-12-14T07:15:00",
+       "originCode": "PNQ",
+       "destinationCode": "BOM",
+       "direction": "OUTBOUND",
+       "duration": {
+        "iso8601": "PT0H54M",
+        "minutes": 54
+       },
+       "flight": {
+        "marketingNumber": "2445",
+        "operatingNumber": "2445"
+       },
+       "segmentKey": "39573338",
+       "originName": "Pune International Airport",
+       "destinationName": "Chhatrapati Shivaji Maharaj International Airport",
+       "stopCount": 0
+      },
+      {
+       "arrivalTime": "2026-12-16T17:59:00",
+       "carrier": {
+        "marketingCode": "ND",
+        "marketingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+        "marketingName": "Nuit\u00e9e Air",
+        "operatingCode": "ND",
+        "operatingLogo": "https://assets.nuitee.flights/static/images/airlines/ND.png",
+        "operatingName": "Nuit\u00e9e Air"
+       },
+       "departureTime": "2026-12-16T17:05:00",
+       "originCode": "BOM",
+       "destinationCode": "PNQ",
+       "direction": "INBOUND",
+       "duration": {
+        "iso8601": "PT0H54M",
+        "minutes": 54
+       },
+       "flight": {
+        "marketingNumber": "2294",
+        "operatingNumber": "2294"
+       },
+       "segmentKey": "3f039711",
+       "originName": "Chhatrapati Shivaji Maharaj International Airport",
+       "destinationName": "Pune International Airport",
+       "stopCount": 0
+      }
+     ],
+     "pricing": {
+      "display": {
+       "total": 11157.82,
+       "currency": "INR",
+       "base": 8368.9,
+       "fees": 0,
+       "taxes": 2788.92,
+       "perPassenger": {
+        "adult": {
+         "base": 8368.9,
+         "currency": "INR",
+         "fees": 0,
+         "taxes": 2788.92,
+         "total": 11157.82
+        },
+        "child": {
+         "base": 6276.14,
+         "currency": "INR",
+         "fees": 0,
+         "taxes": 2092.76,
+         "total": 8368.9
+        },
+        "infant": {
+         "base": 837.1,
+         "currency": "INR",
+         "fees": 0,
+         "taxes": 278.68,
+         "total": 1115.78
+        }
+       }
+      },
+      "converted": true
+     },
+     "baggage": {
+      "hasCarryOnBag": false,
+      "hasCheckedBag": false,
+      "included": [
+       {
+        "bagType": "personal",
+        "description": "Personal item (backpack/handbag)",
+        "passengerType": "ALL",
+        "pieces": 1,
+        "pricing": {
+         "display": {
+          "amount": 0,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "size": "40x30x20cm",
+        "weightKg": 5
+       }
+      ],
+      "paid": [
+       {
+        "bagType": "cabin",
+        "description": "Carry-on bag",
+        "passengerType": "ALL",
+        "pieces": 1,
+        "pricing": {
+         "display": {
+          "amount": 3203.2,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "weightKg": 8
+       },
+       {
+        "bagType": "checked",
+        "description": "Checked bag 23kg",
+        "passengerType": "ALL",
+        "pieces": 1,
+        "pricing": {
+         "display": {
+          "amount": 4804.8,
+          "currency": "INR"
+         },
+         "converted": true
+        },
+        "weightKg": 23
+       }
+      ]
+     },
+     "terms": {
+      "changeable": false,
+      "refundable": false,
+      "summary": [
+       {
+        "level": "warning",
+        "message": "Non-refundable ticket"
+       },
+       {
+        "level": "danger",
+        "message": "Non-changeable ticket"
+       }
+      ]
+     },
+     "cabinClass": "ECONOMY",
+     "fare": {
+      "family": "Economy Light",
+      "mixedCabin": false,
+      "mixedFareFamily": false,
+      "seatsRemaining": 9
+     },
+     "segmentFares": [
+      {
+       "bookingCode": "L",
+       "cabin": "Economy",
+       "fareBasisCode": "LOWPNQ",
+       "fareFamily": "Economy Light",
+       "seatsRemaining": 9,
+       "segmentKey": "39573338"
+      },
+      {
+       "bookingCode": "L",
+       "cabin": "Economy",
+       "fareBasisCode": "LOWPNQ",
+       "fareFamily": "Economy Light",
+       "seatsRemaining": 9,
+       "segmentKey": "3f039711"
+      }
+     ]
+    },
+    "passengers": [
+     {
+      "title": "MR",
+      "firstName": "ARJUN",
+      "lastName": "MEHTA",
+      "birthday": "1990-01-01",
+      "gender": "M",
+      "nationality": "IN"
+     }
+    ],
+    "order": {
+     "reference": {
+      "orderId": "5QS3K7",
+      "airlineBookings": [
+       {
+        "airlineCode": "ND",
+        "airlineName": "Nuit\u00e9e Air",
+        "airlinePnr": "RNKFZM"
+       }
+      ]
+     },
+     "currency": "INR",
+     "status": "confirmed",
+     "price": {
+      "base": 8368.9,
+      "currency": "INR",
+      "taxes": 2788.92,
+      "total": 11157.82
+     },
+     "ticketLimitTime": "2026-11-11T23:41:48.675Z",
+     "timestamp": "2026-11-11T22:41:48.675Z"
+    },
+    "contact": {
+     "firstName": "ARJUN",
+     "lastName": "MEHTA",
+     "email": "test@example.com",
+     "phoneCountryCode": "91",
+     "phoneNumber": "9999999999"
+    },
+    "airlineLocators": [
+     {
+      "airlineCode": "ND",
+      "airlinePnr": "RNKFZM"
+     }
+    ],
+    "payment": {
+     "amount": 11157.82,
+     "currency": "INR"
+    },
+    "paymentStatus": "completed",
+    "pricing": {
+     "subtotal": 11157.82,
+     "totalAmount": 11157.82,
+     "currency": "INR"
+    },
+    "settings": {
+     "autoTicket": true
+    },
+    "ticketData": {
+     "confirmationId": "5QS3K7",
+     "ticketedAt": "2026-11-11T22:41:51.405Z",
+     "ticketedBy": "lite-api-prd-sandbox",
+     "tickets": [
+      {
+       "birthday": "1990-01-01",
+       "documentExpiry": "",
+       "documentNumber": "",
+       "documentType": "",
+       "firstName": "ARJUN",
+       "fullName": "MEHTA/ARJUN",
+       "gender": "M",
+       "lastName": "MEHTA",
+       "middleName": null,
+       "nationality": "IN",
+       "passengerIndex": 0,
+       "status": "issued",
+       "ticketNumber": "9999098306080"
+      }
+     ],
+     "pointOfSale": {
+      "currency": "EUR",
+      "customerCurrency": "INR",
+      "environment": "sandbox",
+      "providerCurrency": "EUR"
+     }
+    },
+    "ticketLimitTime": "2026-11-11T23:41:48.675Z",
+    "lastRefreshedAt": "2026-11-11T22:41:51.473Z",
+    "timings": {
+     "startedAt": "2026-11-11T22:41:48.672Z",
+     "persistedAt": "2026-11-11T22:41:48.713Z",
+     "orderSentAt": "2026-11-11T22:41:48.673Z",
+     "pnrReceivedAt": "2026-11-11T22:41:48.676Z",
+     "completedAt": "2026-11-11T22:41:48.728Z"
+    },
+    "canAddServicesAfterTicketing": false
+   }
+  }
+ ]
+}

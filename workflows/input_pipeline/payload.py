@@ -5,10 +5,12 @@ from models.trip import TripRequest
 from schemas.trip_schema import OrchestratorInput, TripExtraction
 from workflows.input_pipeline.orchestrator_prompt import build_orchestrator_prompt
 
-DEFAULT_TASKS = ["transport", "accommodation", "experiences", "itinerary"]
+# Only used when no task was chosen (payloads built outside the chat, e.g. in tests).
+DEFAULT_TASKS = ["accommodation", "itinerary"]
 
 
-def build_orchestrator_input(original_prompt: str, trip: TripExtraction) -> OrchestratorInput:
+def build_orchestrator_input(original_prompt: str, trip: TripExtraction,
+                             user_profile: dict | None = None) -> OrchestratorInput:
     tasks = trip.requested_tasks or list(DEFAULT_TASKS)
     oi = OrchestratorInput(
         original_prompt=original_prompt,
@@ -16,6 +18,7 @@ def build_orchestrator_input(original_prompt: str, trip: TripExtraction) -> Orch
         missing_information=[],
         clarification_required=False,
         requested_tasks=tasks,
+        user_profile=dict(user_profile or {}),
     )
     _trip_request(oi)  # fail fast if the payload doesn't satisfy the orchestrator contract
     oi.orchestrator_prompt = build_orchestrator_prompt(original_prompt, trip, tasks)

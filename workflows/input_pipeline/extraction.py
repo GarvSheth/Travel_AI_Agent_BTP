@@ -7,7 +7,7 @@ from typing import Optional
 
 from pydantic import ValidationError
 
-from schemas.trip_schema import TripExtraction, parse_star_categories
+from schemas.trip_schema import TRIP_TASKS, TripExtraction, parse_star_categories
 
 SCALAR_FIELDS = [
     "destination", "origin", "departure_date", "return_date",
@@ -15,7 +15,7 @@ SCALAR_FIELDS = [
     "budget", "currency", "trip_style", "accommodation_type",
 ]
 LIST_FIELDS = ["interests", "traveler_details", "requested_tasks"]
-TASKS = ["transport", "accommodation", "experiences", "itinerary"]
+TASKS = list(TRIP_TASKS)
 # Classified intent rather than a stated fact, so it can't have a verbatim quote;
 # it is constrained by the TASKS enum instead.
 UNQUOTED_FIELDS = {"requested_tasks"}
@@ -55,6 +55,7 @@ Trip details already collected: {current_state}
 Conversation so far:
 {history}
 Question the user is answering: {question}
+What earlier chats taught us about this user: {profile}
 
 Read the user's LATEST message phrase by phrase and extract EVERY field it provides —
 not only the field the question was about.
@@ -104,15 +105,30 @@ RULES:
    "me and 2 friends" -> "3"; "family of 4" -> "4". Quote the phrase naming the people.
 8. If the user declines a preference ("no preference", "skip", "none"), omit that field.
 9. For list fields return only the items the latest message adds.
-10. requested_tasks: only when the user explicitly limits what they want (e.g. "just book
-    a hotel" -> ["accommodation"]). For a general trip-planning request, omit it.
-11. Return raw JSON only."""
+10. requested_tasks: only when the user explicitly names what they want done, using
+    "flights" (book flights), "accommodation" (find / book a hotel) and "itinerary"
+    (plan the days), e.g. "just book a hotel" -> ["accommodation"]. Otherwise omit it;
+    the user picks the tasks at the end anyway.
+11. The profile above is background, not part of this trip. Use it only to understand
+    who the user means: "me and Priya" with Priya (wife, 28) in the profile -> num_travelers
+    "2" and traveler_details "Priya (wife, 28)". Never return a profile value the latest
+    message does not mention (the system fills the usual departure point itself).
+12. Return raw JSON only."""
 
 
 def _format_history(history: list[dict]) -> str:
     if not history:
         return "(none)"
     return "\n".join(f"{m['role']}: {m['content']}" for m in history)
+
+
+def _format_profile(profile: Optional[dict]) -> str:
+    if not profile:
+        return "(nothing yet)"
+    return json.dumps({k: v for k, v in profile.items() if k != "companions"}
+                      | {"companions": [c.get("summary") or c["label"]
+                                        for c in profile.get("companions", [])]},
+                      ensure_ascii=False)
 
 
 def call_llm_extraction(
@@ -123,6 +139,7 @@ def call_llm_extraction(
     history: list[dict],
     question: Optional[str],
     today: Optional[date] = None,
+    profile: Optional[dict] = None,
 ) -> dict:
     """Ask the LLM for every field supported by the latest message. Raises on LLM failure."""
     from services.llm_client import get_client
@@ -136,6 +153,7 @@ def call_llm_extraction(
         current_state=json.dumps(known, default=str),
         history=_format_history(history),
         question=question or "(none — this is the initial request)",
+        profile=_format_profile(profile),
     )
     raw = get_client().structured_output(
         messages=[{"role": "user", "content": latest_message}],
